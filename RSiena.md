@@ -17,7 +17,7 @@ RSiena and its manual are being updated rather frequently at R-Forge.
 # Downloads/links
 
 * R install commands: 
-> * install.packages("RSiena", repos="http://R-Forge.R-project.org")
+  * install.packages("RSiena", repos="http://R-Forge.R-project.org")
 * install.packages("RSienaTest", repos="http://R-Forge.R-project.org")
 * For downloading RSiena and RSienaTest, go to the Siena downloads page.
 * You can download the current RSiena users' manual.
