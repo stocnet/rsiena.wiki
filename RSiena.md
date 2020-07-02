@@ -18,33 +18,31 @@ RSiena and its manual are being updated rather frequently at R-Forge.
 
 * R install commands: 
   * install.packages("RSiena", repos="http://R-Forge.R-project.org")
-* install.packages("RSienaTest", repos="http://R-Forge.R-project.org")
+  * install.packages("RSienaTest", repos="http://R-Forge.R-project.org")
 * For downloading RSiena and RSienaTest, go to the Siena downloads page.
 * You can download the current RSiena users' manual.
 * Some websites and resources that can be very helpful for the beginning R user:
-* Excellent simple intro to R from Princeton.
-* General information about R from UCLA.
-* Impatient R, previously Some Hints for the R Beginner, by Patrick Burns with the memorable quote
-* "I asked R users what their biggest stumbling blocks were in learning R. A common answer that I was quite surprised by was that the biggest stumbling block was thinking that R was hard".
-* icebreakeR by Andrew Robinson.
-* Quick R website (intended especially for experienced users of other statistical software).
-* R-bloggers tutorials for learning R by Tal Galili.
-* The official R intro.
+  * Excellent simple intro to R from Princeton.
+  * General information about R from UCLA.
+  * Impatient R, previously Some Hints for the R Beginner, by Patrick Burns with the memorable quote
+  * "I asked R users what their biggest stumbling blocks were in learning R. A common answer that I was quite surprised by was that the biggest stumbling block was thinking that R was hard".
+  * icebreakeR by Andrew Robinson.
+  * Quick R website (intended especially for experienced users of other statistical software).
+  * R-bloggers tutorials for learning R by Tal Galili.
+  * The official R intro.
 * Further general help on R:
-* Course on R and R programming by Ruth Ripley.
-* The "Documentation" links on http://cran.r-project.org
-* R reference card.
-* RStudio, an integrated development environment (IDE) for R, available for all major platforms (like g Windows, Mac OS X, and Linux). This is an alternative to the R gui available for Windows.
-* Another alternative, or rather a convenient complement, is NpptoR, which easily passes on code from the Notepad++ editor (which has nice syntax highlighting) to R.
-* An introductory R script for starting with R, using IMF data collected by David de Jong.
-* An introductory R script to learn R for Social Networks applications, using the Lazega lawyers data , which can also be directed downloaded from this directory with data files.
-* Introduction to Social Network Analysis in R by Michal Bojanowski (ICM, University of Warsaw).
-* R-bloggers, a central hub of content collected from bloggers who write about R (in English).
-* The RSiena project at R-Forge. To allow quick access to new versions of RSiena without bothering too much the maintainers of the R archive, current and beta versions will be made available at R-Forge.
-* The R-Forge page of RSiena contains two packages: the regular package RSiena and the 'experimental' package RSienaTest, which may contain elements that are less extensively tested.
-* Note that you can subscribe to RSS feeds from R-Forge.
-* Also note that in order to successfully install the packages provided on R-Forge, you have to switch to the most recent version of R.
-* At R-forge there is an email discussion list for help concerning RSiena programming.
-* The RSiena information at CRAN (the Comprehensive R Archive Network).
-* Note that a more recent version is at R-Forge.
+  * Course on R and R programming by Ruth Ripley.
+  * The "Documentation" links on http://cran.r-project.org
+  * R reference card.
+  * RStudio, an integrated development environment (IDE) for R, available for all major platforms (like g Windows, Mac OS X, and Linux). This is an alternative to the R gui available for Windows.
+  * Another alternative, or rather a convenient complement, is NpptoR, which easily passes on code from the Notepad++ editor (which has nice syntax highlighting) to R.
+  * An introductory R script for starting with R, using IMF data collected by David de Jong.
+  * An introductory R script to learn R for Social Networks applications, using the Lazega lawyers data , which can also be directed downloaded from this directory with data files.
+  * Introduction to Social Network Analysis in R by Michal Bojanowski (ICM, University of Warsaw).
+  * R-bloggers, a central hub of content collected from bloggers who write about R (in English).
+* The RSiena project on Github. 
+  * To allow quick access to new versions of RSiena without bothering too much the maintainers of the R archive, current and beta versions will be made available on Github.
+  * The RSiena repository contains two main branches: one for the regular package RSiena and the other for the 'experimental' package RSienaTest, which may contain elements that are less extensively tested.
+  * Note that you can 'star' or 'watch' this repository or any particular issues to get updates.
+* The RSiena information at CRAN (the Comprehensive R Archive Network). Note that Github usually has a more recent version.
 * RSiena can also be accessed from visone; a short guide is available at the visone website.
