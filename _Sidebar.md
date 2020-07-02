@@ -3,6 +3,7 @@
 * Background
     * [[Scientific Summary]]
     * [[Literature]]
+    * [[Applications]]
 
 * Software
 
