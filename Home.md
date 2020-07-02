@@ -1,3 +1,5 @@
+# RSiena <img src="https://raw.githubusercontent.com/snlab-nl/rsiena/master/inst/rsienalogo.png" align="right" width="150"/>
+
 SIENA is a program for the statistical analysis of network data, with the focus on social networks.
 Networks here are understood as entire (complete) networks, not as personal (egocentered) networks: it is assumed that a set of nodes (social actors) is given, and all ties (links) between these nodes are known - except perhaps for a moderate amount of missing data.
 SIENA is designed for analyzing various types of data as dependent variables:
