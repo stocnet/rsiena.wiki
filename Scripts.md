@@ -26,7 +26,7 @@ this uses a manufactured data set (longitudinal, 2 waves, 2 networks);
 1. RscriptSienaOrdered.R an example of modeling a network with ordered ties (i.e., valued ties with a small set of ordered categories), by representing them as multiple, ordered networks, using the van de Bunt students data set.
 1.  RscriptSienaBipartite.R an example of co-evolution of a one-mode and a two-mode network, using a set with substance use variables of the Glasgow Teenage Friends and Lifestyle Study data.
 1. Two scripts showing how to analyze a two-mode network as a one-mode network, using structural zeros. This sometimes is useful because it opens up some further possibilities to use RSiena options. The scripts use the data set of the Glasgow Teenage Friends and Lifestyle Study.
-  * RscriptSienaTwoModeAsOneMode.R shows how to analyze a two-mode network as a directed one-mode network.
+   * RscriptSienaTwoModeAsOneMode.R shows how to analyze a two-mode network as a directed one-mode network.
   * TwoModeAsSymmetricOneMode_Siena.R shows how to analyze a two-mode network as a symmetric (non-directed) one-mode network.
 1. RscriptSienaSymmetric.R a brief example of modeling a non-directed network, using the s50 data set.
 1. Composition change in a network: R script and data for illustration, also see the slides.
