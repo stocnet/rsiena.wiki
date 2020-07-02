@@ -1,7 +1,10 @@
 * [[Home]]
 
-* Software
+* Background
     * [[Scientific Summary]]
+    * [[Literature]]
+
+* Software
 
 * Teaching
     * [[Activities and workshops]]
