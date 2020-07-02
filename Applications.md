@@ -11,7 +11,8 @@ Tom A.B. Snijders, Gerhard G. van de Bunt, and Christian E.G. Steglich (2010). I
 DOI: http://dx.doi.org/10.1016/j.socnet.2009.02.004
 Ralf Wölfer, Nadira S. Faber, and Miles Hewstone (2015). Social network analysis in the science of groups: Cross-sectional and longitudinal applications for studying intra-and intergroup behavior. Group Dynamics: Theory, Research, and Practice, 19, 45-61.
 DOI: http://dx.doi.org/10.1037/gdn0000021
-   Research articles
+
+## Research articles
 
 Filip Agneessens and Rafael Wittek, (2012), Where do intra-organizational advice relations come from? The role of informal status and social capital in social exchange. Social Networks, 34, 333-345.
 DOI: http://dx.doi.org/10.1016/j.socnet.2011.04.002.
@@ -344,7 +345,7 @@ DOI: http://dx.doi.org/10.1007/s11067-015-9292-8.
 
 	
 
-Articles about dynamics of personal networks.
+# Articles about dynamics of personal networks.
 Miranda J. Lubbers, Jose Luis Molina, Jurgen Lerner, Ulrik Brandes, Javier Avila, Christopher McCarty (2010). Longitudinal analysis of personal networks. The case of Argentinean migrants in Spain. Social Networks, 32, 91-104.
 DOI: http://dx.doi.org/10.1016/j.socnet.2009.05.001.
 
@@ -352,8 +353,8 @@ DOI: http://dx.doi.org/10.1016/j.socnet.2009.05.001.
 
 
 
-Articles about dynamics of networks and behavior.
-   Tutorial / review articles
+# Articles about dynamics of networks and behavior.
+##    Tutorial / review articles
 
 Yuval Kalish (2019). Stochastic Actor-Oriented Models for the Co-Evolutionof Networks and Behavior: An Introduction and Tutorial. Organizational Research Methods, in press.
 DOI: http://dx.doi.org/10.1177/1094428118825300
@@ -367,7 +368,8 @@ ISBN 9781462525010
 Veenstra, R., and Steglich, C. (2012). Actor-based model for network and behavior dynamics: A tool to examine selection and influence processes. Chapter 34 (pp. 598-618) in B. Laursen, T. D. Little, and N. A. Card (Eds.), Handbook of developmental research methods. New York: Guilford Press.
 Ralf Wölfer, Nadira S. Faber, and Miles Hewstone (2015). Social network analysis in the science of groups: Cross-sectional and longitudinal applications for studying intra-and intergroup behavior. Group Dynamics: Theory, Research, and Practice, 19, 45-61.
 DOI: http://dx.doi.org/10.1037/gdn0000021
-   Meta-analyses of Siena results
+
+## Meta-analyses of Siena results
 
 Xiaoping Deng, Chen Xu, Maowei Cheng, and Xiangkui Zhang (2017). Peer selection and peer influence: A meta-analysis on social network based research on adolescent delinquency. Advances in Psychological Science, 25 (11): 1898-1909. (in Chinese) 
 DOI: http://dx.doi.org/10.3724/SP.J.1042.2017.01898
@@ -375,7 +377,8 @@ Valeria Ivaniushina, Vera Titkova and Daniel Alexandrov (2019). Peer influence i
 DOI: http://dx.doi.org/10.1136/bmjopen2018-028709.
 Owen Gallupe, John McLevey and Sarah Brown (2018). Selection and influence: A meta-analysis of the association between peer and personal offending. Journal of Quantitative Criminology, 1-23.
 DOI: https://doi.org/10.1007/s10940-018-9384-y
-   Special issue
+
+## Special issue
 
 Journal of Research on Adolescence, 23, Issue 3, pages 399-603. 
 Special Issue: Network and Behavior Dynamics in Adolescence.
@@ -383,7 +386,7 @@ Introduction:
 René Veenstra, Jan Kornelis Dijkstra, Christian Steglich and Maarten H. W. Van Zalk (2013). Network-Behavior Dynamics. Journal of Research on Adolescence, 23, 399-412. 
 DOI: http://dx.doi.org/10.1111/jora.12070.
 
-   Research articles
+##    Research articles
 
 jimi adams and David R. Schaefer (2016). How Initial Prevalence Moderates Network-based Smoking Change: Estimating Contextual Effects with Stochastic Actor-based Models . Journal of Health and Social Behavior , 57, 22-38.
 DOI: http://dx.doi.org/10.1177/0022146515627848
@@ -811,7 +814,8 @@ DOI: http://dx.doi.org/10.1007/s10551-014-2270-0
 
 
 
-Articles about two-mode networks (most of these are about co-evolution of a one-mode and a two-mode network, hence multivariate)
+# Articles about two-mode networks (most of these are about co-evolution of a one-mode and a two-mode network, hence multivariate)
+
 jimi adams, David R. Schaefer and Andrea Vest Ettikal (2020). Crafting mosaics: Person-centered religious influence and selection in adolescent friendships. Journal for the Scientific Study of Religion DOI: https://doi.org/10.1111/jssr.12638.
 Viviana Amati, Alessandro Lomi, Daniele Mascia, and Francesca Pallotti (2019). The Co-evolution of Organizational and Network Structure: The Role of Multilevel Mixing and Closure Mechanisms. Organizational Research Methods, in press.
 DOI: https://doi.org/10.1177/1094428119857469
@@ -848,7 +852,7 @@ DOI: https://doi.org/10.1111/deci.12347
 	
 
 
-Articles about multivariate and valued networks
+# Articles about multivariate and valued networks
 Christian Berger and Jan Kornelis Dijkstra (2013). Competition, Envy, or Snobbism? How Popularity and Friendships Shape Antipathy Networks of Adolescents. Journal of Research on Adolescence, 23, 486-495. 
 DOI: http://dx.doi.org/10.1111/jora.12048
 A paper about a stochastic actor-based model not using Siena:
@@ -918,7 +922,7 @@ DOI: https://doi.org/10.1111//jora.12501
 	
 
 
-Articles about exponential random graph models
+# Articles about exponential random graph models
 Chu-Shore, Jesse (2010). Homogenization and specialization effects of international trade: are cultural goods exceptional? World Development 38, 37-47.
 DOI: http://dx.doi.org/10.1016/j.worlddev.2009.06.001.
 Lea Ellwardt, Giuseppe (Joe) Labianca, and Rafael Wittek (2012). Who are the objects of positive and negative gossip at work?: A social network perspective on workplace gossip. Social Networks, 34, 193-205.
