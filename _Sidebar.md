@@ -10,6 +10,7 @@
 
 * Teaching
     * [[Activities and workshops]]
+    * [[Scripts]]
 
 * Projects
     * [[Research projects]]
