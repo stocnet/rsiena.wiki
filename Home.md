@@ -20,7 +20,7 @@ The main approach used by SIENA for modeling dynamics of network (or of networks
 
 The statistical analysis in SIENA is done on the basis of computer simulation of the network. This can be time consuming. In view of the detailed approach to network dynamics and the required computing resources, the method is applicable in principle to networks on approximately 10 to 1,000 nodes. For multiple replications of smaller networks (down to 4 or 5 nodes), a multilevel option sienaBayes() is (still experimentally) available in RSienaTest.
 
-A scientific summary is given [here][scientific summary]. 
+A scientific summary is given [here][scientific-summary]. 
 The methods implemented in SIENA are described in the papers given in the webpage with literature. 
 Many further articles with applications are given in the webpage with further applications. 
 The program is obtained as a package within R and the extensive manual is downloadable here.
