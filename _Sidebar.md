@@ -5,8 +5,9 @@
     * [[Literature]]
     * [[Applications]]
 
-* Software
+* Downloads
     * [[SIENA in R]]
+    * [[Data]]
 
 * Teaching
     * [[Activities and workshops]]
