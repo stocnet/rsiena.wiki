@@ -36,7 +36,7 @@ this uses a manufactured data set (longitudinal, 2 waves, 2 networks);
 1. Scripts to help making influence tables (see the corresponding section in the manual): [InfluenceTables.r](https://www.stats.ox.ac.uk/~snijders/siena/InfluenceTables.r).
 (Note: the influence table available 6-16 February, 2018 had an error in the average similarity effect.)
 1. Random coefficient multilevel estimation of the Stochastic Actor-Oriented Model:
-   1.[RscriptsienaBayes.r](https://www.stats.ox.ac.uk/~snijders/siena/RscriptsienaBayes.r), an example script for the function sienaBayes in RSienaTest, using a [multi-group data set](https://www.stats.ox.ac.uk/~snijders/siena/TwentyOne.RData) from Andrea Knecht's data, of which a description of one class [is to be found here](https://www.stats.ox.ac.uk/~snijders/siena/tutorial2010_data.htm).
+   1. [RscriptsienaBayes.r](https://www.stats.ox.ac.uk/~snijders/siena/RscriptsienaBayes.r), an example script for the function sienaBayes in RSienaTest, using a [multi-group data set](https://www.stats.ox.ac.uk/~snijders/siena/TwentyOne.RData) from Andrea Knecht's data, of which a description of one class [is to be found here](https://www.stats.ox.ac.uk/~snijders/siena/tutorial2010_data.htm).
    1. [BayesPlots.r](https://www.stats.ox.ac.uk/~snijders/siena/BayesPlots.r), a collection of plotting functions for sienaBayesFit objects, produced by sienaBayes.
 1. A script by Robert Krause, detailing how to implement multiple imputation of missing data as proposed in the paper
 Robert W. Krause, Mark Huisman, and Tom A.B. Snijders (2018), Multiple imputation for longitudinal network data. Italian Journal of Applied Statistics, 30, 33-57.
