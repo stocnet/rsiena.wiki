@@ -41,8 +41,8 @@ this uses a manufactured data set (longitudinal, 2 waves, 2 networks);
 1. A script by Robert Krause, detailing how to implement multiple imputation of missing data as proposed in the paper
 Robert W. Krause, Mark Huisman, and Tom A.B. Snijders (2018), Multiple imputation for longitudinal network data. Italian Journal of Applied Statistics, 30, 33-57.
 http://sa-ijas.stat.unipd.it/sites/sa-ijas.stat.unipd.it/files/10.26398-IJAS.0030-002.pdf
-   1. The script: [multipleImputation_for_RSiena.R](https://www.stats.ox.ac.uk/~snijders/siena/);
-   1. The explanation: [AdSUMMissingDataMD.html](https://www.stats.ox.ac.uk/~snijders/siena/);
+   1. The script: [multipleImputation_for_RSiena.R](https://www.stats.ox.ac.uk/~snijders/siena/multipleImputation_for_RSiena.R);
+   1. The explanation: [AdSUMMissingDataMD.html](https://www.stats.ox.ac.uk/~snijders/siena/AdSUMMissingDataMD.html);
    1. The R MarkDown file of the explanation: [AdSUMMissingDataMD.Rmd](https://www.stats.ox.ac.uk/~snijders/siena/AdSUMMissingDataMD.Rmd).
 1. A script by Robert Krause and Anna Iashina, detailing how to implement multiple imputation of missing data for network and behavior studies.
    1. The script: [MultipleImputationNetworkAndBehaviorScript.R](https://www.stats.ox.ac.uk/~snijders/siena/MultipleImputationNetworkAndBehaviorScript.R);
