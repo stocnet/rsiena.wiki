@@ -65,4 +65,4 @@ Supplementary materials of the paper:
 1. Lab: [analysis of multiplex networks](https://www.stats.ox.ac.uk/~snijders/siena/lab-multiplex.zip)
 1. Lab: [two-mode network analysis](https://www.stats.ox.ac.uk/~snijders/siena/lab-bipartite-Glasgow.zip)
 
-[Here are R scripts for some of the practicals](https://www.stats.ox.ac.uk/~snijders/siena/siena_practicals.htm).
+[Here is an R script for one of the practicals](https://www.stats.ox.ac.uk/~snijders/siena/practical-segregation.R).
