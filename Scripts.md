@@ -5,16 +5,16 @@ Remarks about errors or improvements may be sent to the Siena - StOCNET discussi
 
 # Scripts
 
-**Note that most of these script will be migrated into the R package as vignettes**
+**Note that some of these scripts will be migrated into the R package as vignettes**
 
 The five introductory scripts mentioned in Section 2.4 of the RSiena users' manual are contained with a sixth piece.
 
-1. [basicRSiena.r](https://github.com/snlab-nl/rsiena/vignettes/basicRSiena.r) An example of a basic sequence of commands for estimating a model by function siena07() of RSiena.
-1. [Rscript01DataFormat.R](https://github.com/snlab-nl/rsiena/inst/scripts/Rscript01DataFormat.R) with some basic information about R, networks, data formats etc; with an example data file arclistdata.dat.
-1. [RSienaSNADescriptives.R](https://github.com/snlab-nl/rsiena/inst/scripts/RSienaSNADescriptives.R) with some descriptives, using package sna.
-1. [Rscript02SienaVariableFormat.R](https://github.com/snlab-nl/rsiena/inst/scripts/Rscript02SienaVariableFormat.R) for how to specify data as variables in RSiena, and specify the model; using the s50 data set.
-1. [Rscript03SienaRunModel.R](https://github.com/snlab-nl/rsiena/inst/scripts/Rscript03SienaRunModel.R) for how to carry out the estimation and look at the results;
-1. [Rscript04SienaBehaviour.R](https://github.com/snlab-nl/rsiena/inst/scripts/Rscript04SienaBehaviour.R) for how to specify models for dynamics of networks and behaviour;
+1. [basicRSiena.r](https://www.stats.ox.ac.uk/~snijders/siena/basicRSiena.r) An example of a basic sequence of commands for estimating a model by function siena07() of RSiena.
+1. [Rscript01DataFormat.R](https://www.stats.ox.ac.uk/~snijders/siena/Rscript01DataFormat.R) with some basic information about R, networks, data formats etc; with an example data file arclistdata.dat.
+1. [RSienaSNADescriptives.R](https://www.stats.ox.ac.uk/~snijders/siena/RSienaSNADescriptives.R) with some descriptives, using package sna.
+1. [Rscript02SienaVariableFormat.R](https://www.stats.ox.ac.uk/~snijders/siena/Rscript02SienaVariableFormat.R) for how to specify data as variables in RSiena, and specify the model; using the s50 data set.
+1. [Rscript03SienaRunModel.R](https://www.stats.ox.ac.uk/~snijders/siena/Rscript03SienaRunModel.R) for how to carry out the estimation and look at the results;
+1. [Rscript04SienaBehaviour.R](https://www.stats.ox.ac.uk/~snijders/siena/Rscript04SienaBehaviour.R) for how to specify models for dynamics of networks and behaviour;
 
 In addition there are some other scripts.
 
