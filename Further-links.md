@@ -4,10 +4,9 @@
 ## Websites related to SIENA
 
 * The user Group for SIENA and StOCNET: http://groups.yahoo.com/groups/stocnet/
-* The RSiena information at CRAN (the Comprehensive R Archive Network).
-* The RSiena project at R-Forge. To allow quick access to new versions of RSiena without bothering too much the maintainers of the R archive, current and beta versions are listed at R-Forge.
+* The [RSiena information at CRAN](https://cran.r-project.org/web/packages/RSiena/index.html) (the Comprehensive R Archive Network).
+* The [RSiena project at R-Forge](http://r-forge.r-project.org/R/?group_id=461). To allow quick access to new versions of RSiena without bothering too much the maintainers of the R archive, current and beta versions are listed at R-Forge. However, this GitHub project is now superseding the R-Forge repository.
 * RSienaTest is available only from R-Forge.
-* At R-forge there is an email discussion list for help concerning the coding of RSiena (this is a discussion list for programmers; for users, the yahoo group mentioned above is more appropriate).
 
 ## Websites of persons who have contributed to the methods in SIENA and/or the computer program
 
@@ -23,7 +22,7 @@
 * Michael Schweinberger: http://www.stat.rice.edu/~ms88/
 * Tom Snijders: http://www.stats.ox.ac.uk/~snijders/ with associated Social networks page.
 * Christoph Stadtfeld: https://sn.ethz.ch/profile.html?persid=210738
-* Christian Steglich: https://www.rug.nl/staff/c.e.g.steglich/, 
+* Christian Steglich: https://www.rug.nl/staff/c.e.g.steglich/ and 
 https://liu.se/en/employee/chrst41
 * Marijtje van Duijn: http://www.rug.nl/staff/m.a.j.van.duijn/
 
