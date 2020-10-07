@@ -5,8 +5,6 @@ Remarks about errors or improvements may be sent to the Siena - StOCNET discussi
 
 # Scripts
 
-**Note that some of these scripts will be migrated into the R package as vignettes**
-
 The five introductory scripts mentioned in Section 2.4 of the RSiena users' manual are contained with a sixth piece.
 
 1. [basicRSiena.r](https://www.stats.ox.ac.uk/~snijders/siena/basicRSiena.r) An example of a basic sequence of commands for estimating a model by function siena07() of RSiena. This is used for the vignette included in RSiena.
