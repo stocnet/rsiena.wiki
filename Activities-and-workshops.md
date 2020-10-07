@@ -5,7 +5,7 @@
 
 # Previous workshops, still with valuable material:
 
-* We hope in future also to continue the Siena Winter School Series, which started in 2005.
+* We hope in future also to continue the [Siena Winter School Series](http://steglich.gmw.rug.nl/dynamics/workshop/), which started in 2005.
 * The workshop on multilevel SAOM estimation by the function sienaBayes held in September 2019 at the EUSN in Zürich.
 * The slides of the Advanced Siena users' workshop at Sunbelt 2018 are available here.
 * The slides of the Advanced Siena user's workshop at Sunbelt 2014 are available here.
