@@ -9,7 +9,7 @@ Remarks about errors or improvements may be sent to the Siena - StOCNET discussi
 
 The five introductory scripts mentioned in Section 2.4 of the RSiena users' manual are contained with a sixth piece.
 
-1. [basicRSiena.r](https://www.stats.ox.ac.uk/~snijders/siena/basicRSiena.r) An example of a basic sequence of commands for estimating a model by function siena07() of RSiena.
+1. [basicRSiena.r](https://www.stats.ox.ac.uk/~snijders/siena/basicRSiena.r) An example of a basic sequence of commands for estimating a model by function siena07() of RSiena. This is used for the vignette included in RSiena.
 1. [Rscript01DataFormat.R](https://www.stats.ox.ac.uk/~snijders/siena/Rscript01DataFormat.R) with some basic information about R, networks, data formats etc; with an example data file arclistdata.dat.
 1. [RSienaSNADescriptives.R](https://www.stats.ox.ac.uk/~snijders/siena/RSienaSNADescriptives.R) with some descriptives, using package sna.
 1. [Rscript02SienaVariableFormat.R](https://www.stats.ox.ac.uk/~snijders/siena/Rscript02SienaVariableFormat.R) for how to specify data as variables in RSiena, and specify the model; using the s50 data set.
