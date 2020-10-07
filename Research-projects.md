@@ -1,4 +1,4 @@
-Viviana Amati: The SIENA program is itself the product of an ongoing research effort. The research team is composed of Tom Snijders, Christian Steglich, Viviana Amati, Johan Koskinen, Nynke Niezink, Robert Krause, Mark Huisman, with earlier contributions made by Krists Boitmanis, Ruth Ripley, Josh Lospinoso, Felix Schönenberger, Paulina Preciado, Michael Schweinberger, Marijtje van Duijn, Charlotte Greenan, and Mark Ortmann.
+The SIENA program is itself the product of an ongoing research effort. The research team is composed of Tom Snijders, Christian Steglich, Viviana Amati, Johan Koskinen, Nynke Niezink, Robert Krause, Mark Huisman, with earlier contributions made by Krists Boitmanis, Ruth Ripley, Josh Lospinoso, Felix Schönenberger, Paulina Preciado, Michael Schweinberger, Marijtje van Duijn, Charlotte Greenan, and Mark Ortmann.
 The earlier computer implementation of version up to Siena 3 was part of the StOCNET project, an activity of Christian Steglich, Tom Snijders, and SciencePlus (Bert Straatman), with important earlier contributions from Evelien Zeggelink, Peter Boer, Mark Huisman, and others.
 
 
