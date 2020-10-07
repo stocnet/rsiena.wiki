@@ -6,10 +6,10 @@
 # Previous workshops, still with valuable material:
 
 * We hope in future also to continue the [Siena Winter School Series](http://steglich.gmw.rug.nl/dynamics/workshop/), which started in 2005.
-* The [workshop on multilevel SAOM estimation by the function sienaBayes](Workshop_sienaBayes.htm) held in September 2019 at the EUSN in Zürich.
-* The [slides of the Advanced Siena users' workshop at Sunbelt 2018](SienaAdvancedUsersWorkshop2018.pdf).
-* The [slides of the Advanced Siena user's workshop at Sunbelt 2014](SienaAdvancedUsersSunbelt2014.pdf).
-* [Here is the site](SummerSchool_QMSS2.htm) with the program and further information about the Summer School on Network dynamics , held in Groningen, August 29 - September 6, 2011. This was part of the QMSS-2 ('Quantitative Methods in the Social Sciences') program. 
+* The [workshop on multilevel SAOM estimation by the function sienaBayes](https://www.stats.ox.ac.uk/~snijders/siena/Workshop_sienaBayes.htm) held in September 2019 at the EUSN in Zürich.
+* The [slides of the Advanced Siena users' workshop at Sunbelt 2018](https://www.stats.ox.ac.uk/~snijders/siena/SienaAdvancedUsersWorkshop2018.pdf).
+* The [slides of the Advanced Siena user's workshop at Sunbelt 2014](https://www.stats.ox.ac.uk/~snijders/siena/SienaAdvancedUsersSunbelt2014.pdf).
+* [Here is the site](https://www.stats.ox.ac.uk/~snijders/siena/SummerSchool_QMSS2.htm) with the program and further information about the Summer School on Network dynamics , held in Groningen, August 29 - September 6, 2011. This was part of the QMSS-2 ('Quantitative Methods in the Social Sciences') program. 
 
 # User Groups:
 
