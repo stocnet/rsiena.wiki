@@ -3,7 +3,7 @@
 
 ## Websites related to SIENA
 
-* The user Group for SIENA and StOCNET: http://groups.yahoo.com/groups/stocnet/
+* The user Group for SIENA and StOCNET: https://groups.io/g/RSiena
 * The [RSiena information at CRAN](https://cran.r-project.org/web/packages/RSiena/index.html) (the Comprehensive R Archive Network).
 * The [RSiena project at R-Forge](http://r-forge.r-project.org/R/?group_id=461). To allow quick access to new versions of RSiena without bothering too much the maintainers of the R archive, current and beta versions are listed at R-Forge. However, this GitHub project is now superseding the R-Forge repository.
 * RSienaTest is available only from R-Forge.
@@ -15,9 +15,9 @@
 * James Hollway: https://jameshollway.com
 * Mark Huisman: http://www.rug.nl/staff/j.m.e.huisman/
 * Johan Koskinen: http://www.findanexpert.unimelb.edu.au/individual/person136290
-* Robert Krause: https://liu.se/en/employee/kraro03
+* Robert Krause: https://www.ewi-psy.fu-berlin.de/einrichtungen/arbeitsbereiche/methoden_und_evaluation/beschaeftigte/Robert-Krause
 * Josh Lospinoso: http://www.lospi.net/
-* Nynke Niezink: http://www.stat.cmu.edu/people/faculty/nynke-niezink,
+* Nynke Niezink: http://www.stat.cmu.edu/people/faculty/nynke-niezink
 * Ruth Ripley: http://www.stats.ox.ac.uk/~ruth/
 * Michael Schweinberger: http://www.stat.rice.edu/~ms88/
 * Tom Snijders: http://www.stats.ox.ac.uk/~snijders/ with associated Social networks page.
