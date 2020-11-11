@@ -14,6 +14,6 @@
 # User Groups:
 
 There exists a User Group for Siena and StOCNET to exchange information and seek technical advice on using the Siena and StOCNET software to analyze network data.
-The address is http://groups.yahoo.com/groups/stocnet/.
+The address is https://groups.io/g/RSiena.
 
 At R-forge there is an email discussion list for help for programmers of the internal R and C++ code of RSiena. 
