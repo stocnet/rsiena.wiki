@@ -26,7 +26,7 @@ Many further articles with applications are given in the webpage with further ap
 The program is obtained as a package within R and the extensive manual is downloadable here.
 
 There exists a User Group for Siena and StOCNET to exchange information and seek technical advice on using the Siena and StOCNET software to analyze network data.
-The address is http://groups.yahoo.com/groups/stocnet/.
+The address is https://groups.io/g/RSiena.
 
 SIENA version 4, also called RSiena, is a contributed package for the R statistical system, see https://cran.r-project.org/package=RSiena. 
 It can be installed in the regular way from CRAN, but often a more recent version is obtainable as indicated at the downloads page. 
