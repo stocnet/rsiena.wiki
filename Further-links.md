@@ -5,8 +5,8 @@
 
 * The user Group for SIENA and StOCNET: https://groups.io/g/RSiena
 * The [RSiena information at CRAN](https://cran.r-project.org/web/packages/RSiena/index.html) (the Comprehensive R Archive Network).
-* The [RSiena project at R-Forge](http://r-forge.r-project.org/R/?group_id=461). To allow quick access to new versions of RSiena without bothering too much the maintainers of the R archive, current and beta versions are listed at R-Forge. However, this GitHub project is now superseding the R-Forge repository.
-* RSienaTest is available only from R-Forge.
+* The [RSiena project at R-Forge](http://r-forge.r-project.org/R/?group_id=461) which was the predecessor of this GitHub project.  
+  However, RSienaTest is still available only from R-Forge.
 
 ## Websites of persons who have contributed to the methods in SIENA and/or the computer program
 
