@@ -51,7 +51,10 @@ http://sa-ijas.stat.unipd.it/sites/sa-ijas.stat.unipd.it/files/10.26398-IJAS.003
 Supplementary materials of the paper:
    1. [01_Model_and_Sim.R](https://journals.sagepub.com/doi/suppl/10.1177/2378023118816545/suppl_file/01_Model_and_Sim.R) This file is code for running the Stochastic actor-oriented model, and outputting a single chain from the results in dataframe format, using the returnChains parameter. See also the file [WorkOnChains.r mentioned above. In the example included in the paper, the 50th chain from the estimation between Waves I and II is used, with the s50 data set internal in RSiena. You can change these settings in the code.
    1. [02_Visualization.R](https://journals.sagepub.com/doi/suppl/10.1177/2378023118816545/suppl_file/02_Visualization.R) This file takes the dataframe output from the script above, combines it with the initial network data from the s501 datafile, and converts those into a networkDynamic object that is visualized with the ndtv package. The connection between the previous script and this is the dataframe called df. Execution of this script requires that you have the networkDynamic and ndtv packages (with dependencies) installed.
-   1. [03_Viz_Only.html](https://journals.sagepub.com/doi/suppl/10.1177/2378023118816545/suppl_file/03_Viz_Only.html) (5MB) This file is only the dynamic visualization (Figure 1 in the paper) as an embeddable html file.
+   1. [03_Viz_Only.html](https://journals.sagepub.com/doi/suppl/10.1177/2378023118816545/suppl_file/03_Viz_Only.html) (5MB) This file is only the dynamic visualization (Figure 1 in the paper) as an embeddable html file. 
+1. Scripts for checking whether the number of runs in Phase 3 is large enough for reliable estimation of standard errors:
+   1. The basic script: [SE_checks.R](https://www.stats.ox.ac.uk/~snijders/siena/SE_checks.R)
+   2. A script illustrating its use: [RscriptStandardErrors.R](https://www.stats.ox.ac.uk/~snijders/siena/RscriptStandardErrors.R)
 
 # Practicals
 
