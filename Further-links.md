@@ -20,7 +20,7 @@
 * Nynke Niezink: http://www.stat.cmu.edu/people/faculty/nynke-niezink
 * Ruth Ripley: http://www.stats.ox.ac.uk/~ruth/
 * Michael Schweinberger: http://www.stat.rice.edu/~ms88/
-* Tom Snijders: http://www.stats.ox.ac.uk/~snijders/ with associated Social networks page.
+* Tom Snijders: http://www.stats.ox.ac.uk/~snijders/ 
 * Christoph Stadtfeld: https://sn.ethz.ch/profile.html?persid=210738
 * Christian Steglich: https://www.rug.nl/staff/c.e.g.steglich/ and 
 https://liu.se/en/employee/chrst41
