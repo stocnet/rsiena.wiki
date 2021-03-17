@@ -55,6 +55,8 @@ Supplementary materials of the paper:
 1. Scripts for checking whether the number of runs in Phase 3 is large enough for reliable estimation of standard errors:
    1. The basic script: [SE_checks.R](https://www.stats.ox.ac.uk/~snijders/siena/SE_checks.R)
    2. A script illustrating its use: [RscriptStandardErrors.R](https://www.stats.ox.ac.uk/~snijders/siena/RscriptStandardErrors.R)
+1. A script [GMoMscript.R](https://www.stats.ox.ac.uk/~snijders/siena/GMoMscript.R) demonstrating how to use the Generalized Method of Moments (*GMoM*), functional since version 1.2.32. Also see Sections 6.9 and 6.10 of the manual.
+
 
 # Practicals
 
