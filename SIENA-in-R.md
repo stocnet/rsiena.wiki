@@ -14,8 +14,10 @@ RSiena and its manual are being updated rather frequently at GitHub.
 # Downloads/links
 
 * R install commands: 
-  * install.packages("RSiena") for the CRAN version
-  * If you have installed the `remotes` package:    
-    (remotes::install_github("stocnet/rsiena", build=FALSE))
-* For downloading RSiena and multiSiena, go to (the Siena downloads page)[https://www.stats.ox.ac.uk/~snijders/siena/siena_downloads.htm].
-* You can download the current [RSiena users' manual](https://github.com/stocnet/rsiena/blob/main/docs/manual/RSiena_Manual.pdf).
+  * To obtain the CRAN version:    
+    install.packages("RSiena")
+  * To obtain the current GitHub version:    
+    If you have installed the `remotes` package:    
+    remotes::install_github("stocnet/rsiena", build=FALSE)
+  * For downloading RSiena and multiSiena, go to [the Siena downloads page](https://www.stats.ox.ac.uk/~snijders/siena/siena_downloads.htm).
+  * You can download the current [RSiena users' manual](https://github.com/stocnet/rsiena/blob/main/docs/manual/RSiena_Manual.pdf).
