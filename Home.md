@@ -1,4 +1,4 @@
-# RSiena <img src="https://raw.githubusercontent.com/snlab-nl/rsiena/main/inst/rsienalogo.png" align="right" width="150"/>
+# RSiena <img src="https://raw.githubusercontent.com/stocnet/rsiena/main/inst/rsienalogo.png" align="right" width="150"/>
 
 SIENA is a program for the statistical analysis of network data, with the focus on social networks.
 Networks here are understood as entire (complete) networks, not as personal (egocentered) networks: it is assumed that a set of nodes (social actors) is given, and all ties (links) between these nodes are known - except perhaps for a moderate amount of missing data.
@@ -15,10 +15,10 @@ This is like longitudinal network data, but in addition there are one or more ch
 The ERG model is implemented in SIENA version 3, but not any more in version 4 (RSiena). It is still available, but no longer maintained.
 
 The name SIENA stands for _Simulation Investigation for Empirical Network Analysis_. 
-The method is implemented in the R package RSiena, and the more experimental version RSienaTest.
+The method is implemented in the R package RSiena, and its sister package multiSiena.
 The main approach used by SIENA for modeling dynamics of network (or of networks and behavior) is an actor-oriented model, in which it is assumed that the social actors who are represented by the nodes in the network play a crucial role in changing their ties to other actors; in the case of associated behavior dynamics, also in changing their behavior. All of these models are Markov chain models; such models are more applicable to relations and behavioral variables that can be regarded as states than to relations or behavior that are more adequately regarded as non-enduring events.
 
-The statistical analysis in SIENA is done on the basis of computer simulation of the network. This can be time consuming. In view of the detailed approach to network dynamics and the required computing resources, the method is applicable in principle to networks on approximately 10 to 1,000 nodes. For multiple replications of smaller networks (down to 4 or 5 nodes), a multilevel option sienaBayes() is (still experimentally) available in RSienaTest.
+The statistical analysis in SIENA is done on the basis of computer simulation of the network. This can be time consuming. In view of the detailed approach to network dynamics and the required computing resources, the method is applicable in principle to networks on approximately 10 to 1,000 nodes. For multiple replications of smaller networks (from 4 or 5 up to 40 or 60 nodes), a multilevel option sienaBayes() is available in multiSiena. The latter package is available from [the Siena downloads site](https://www.stats.ox.ac.uk/~snijders/siena/siena_downloads.htm).
 
 A scientific summary is available through the link to the right of this page. 
 The methods implemented in SIENA are described in the papers given in the webpage with literature. 
@@ -31,20 +31,14 @@ The address is https://groups.io/g/RSiena.
 SIENA version 4, also called RSiena, is a contributed package for the R statistical system, see https://cran.r-project.org/package=RSiena. 
 It can be installed in the regular way from CRAN, but often a more recent version is obtainable as indicated at the downloads page. 
 The incorporation of RSiena in R makes available all other possibilities offered by R; in particular, to execute R in a Mac, Unix/Linux, or Solaris environment. 
-Further information on RSiena is on the RSiena page.
+Further information on RSiena is on [the Siena website](https://www.stats.ox.ac.uk/~snijders/siena/).
 
 RSiena was the recipient of the 2017 INSNA William D Richards Award. 
 This is a "lifetime achievement award" for "publically available social network analysis software without which it would be impossible to study social networks".
 
-Known bugs and new papers are given at the news webpage.
+Known bugs and new papers are given at [the Siena news page](https://www.stats.ox.ac.uk/~snijders/siena/siena_news.htm).
 
 The SIENA program is part of an ongoing research effort. 
-The research team is composed of Tom Snijders, Christian Steglich, Johan Koskinen, Nynke Niezink, Viviana Amati, Christoph Stadtfeld, Robert Krause, and James Hollway, with earlier contributions from Ruth Ripley, Krists Boitmanis, Felix Schönenberger Charlotte Greenan, Josh Lospinoso, Paulina Preciado, Michael Schweinberger, Mark Huisman, and Marijtje van Duijn. 
+The research team is composed of Tom Snijders, Christian Steglich, Johan Koskinen, Nynke Niezink, Viviana Amati, Christoph Stadtfeld, Robert Krause, and James Hollway, with earlier contributions from Ruth Ripley, Krists Boitmanis, Felix Schönenberger, Charlotte Greenan, Josh Lospinoso, Paulina Preciado, Michael Schweinberger, Mark Huisman, and Marijtje van Duijn. 
 Courses and a user group are mentioned at the activities webpage.
 
-The earlier SIENA 3 program also contains methods for analyzing Exponential Random Graph Models (ERGMs). 
-For the latter methods, users now are referred to the standalone program pnet or the R package statnet, although the old SIENA version 3 still is available for those who wish to use it. 
-It runs under Windows. 
-The StOCNET interface still can be downloaded, but is no longer maintained.
-SIENA 3 can be executed from the StOCNET environment, or as a stand alone program. 
-The StOCNET project was an activity of Christian Steglich, Tom Snijders, and SciencePlus (Minne Oostra), with important earlier contributions from Evelien Zeggelink, Peter Boer, Bert Straatman, Mark Huisman, and others.
