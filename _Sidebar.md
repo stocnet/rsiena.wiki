@@ -11,7 +11,7 @@
 
 * Teaching
     * [[Activities and workshops]]
-    * [[Workshop "Creating effects in RSiena"
+    * [[Workshop "Creating effects in RSiena"]]
     * [[Scripts]]
 
 * Projects
