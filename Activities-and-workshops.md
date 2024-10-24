@@ -1,7 +1,10 @@
 # Workshops and courses:
 
-* There are frequent courses, usually multi-day. Currently, none are planned.
-* We hope in future also to continue the Siena Winter School Series, which started in 2005.
+* There are frequent courses, usually multi-day. 
+* The 15th Winter School on Longitudinal Social Network Analysis and Advanced Siena Users' Meeting (AdSUM-2025)
+will take place 20-24 January 2025 in Groningen.    
+Further information and registration is at https://steglich.gmw.rug.nl/workshops/Groningen2025-call.htm .    
+
 
 # Previous workshops, still with valuable material:
 
