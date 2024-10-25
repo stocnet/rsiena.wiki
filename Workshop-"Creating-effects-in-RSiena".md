@@ -10,7 +10,7 @@ A prerequisite for the workshop is a basic knowledge of C++ programming.
 
 ***
 
-####_Preparations to do before the course_
+#### _Preparations to do before the course_
 
 * Make sure that you know about the concept of `inheritance` in C++.
 * Find out (if it is new to you) how to install the `RSiena` package from source.   
