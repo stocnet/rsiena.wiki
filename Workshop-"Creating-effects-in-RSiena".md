@@ -8,9 +8,9 @@ This is a workshop for RSiena users. There are no financial costs.
 The aim is that workshop participants will be able to create their own effects.  
 A prerequisite for the workshop is a basic knowledge of C++ programming.
 
-####
+***
 
-*** _Preparations to do before the course_
+####_Preparations to do before the course_
 
 * Make sure that you know about the concept of `inheritance` in C++.
 * Find out (if it is new to you) how to install the `RSiena` package from source.   
@@ -30,10 +30,9 @@ and the corresponding .cpp file
  Also look at their definitions in the manual; calculating the effect statistics in these classes is done by the use of, respectively, `egoStatistic` and `tieStatistic`.     
 You are just requested to take a look and try to make sense of what is going on there.
    
-
 ***
 
-####  _Program_
+#### _Program_
 
 #### _Tuesday November 5, 2024; 10.00-12.00 (time zone Amsterdam NL)_      
 _Rhythm:_     
