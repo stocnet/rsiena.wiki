@@ -11,7 +11,6 @@ A prerequisite for the workshop is a basic knowledge of C++ programming.
 
 ####
 
-
 ***
 
 _Preparations to do before the course_
@@ -30,8 +29,7 @@ and the corresponding .cpp file
 2. The function which is used for the network effect effects `inPop`, `inPopSqrt`, and `inPop.c`:       
 [IndegreePopularityEffect.h](https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.h)     
 and the corresponding .cpp file   
-[IndegreePopularityEffect.cpp](https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.cpp)    
-   
+[IndegreePopularityEffect.cpp](https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.cpp)       
  Also look at their definitions in the manual; calculating the effect statistics in these classes is done by the use of, respectively, `egoStatistic` and `tieStatistic`.     
 You are just requested to take a look and try to make sense of what is going on there.
    
@@ -39,7 +37,13 @@ You are just requested to take a look and try to make sense of what is going on 
 ***
 
 ####
-_Tuesday November 5, 2024; 10.00-12.00 (time zone Amsterdam NL)_
+Program
+
+####
+_Tuesday November 5, 2024; 10.00-12.00 (time zone Amsterdam NL)_     
+Rhythm: we will be online 10.00-10.15, break, 10.20-10.35, short break, 10.40-10.50; break; 
+11.05-11.20, break, 11.25-11.40, break, 11.45-12.00.    
+(This is to avoid 'online fatigue'; let us see if it works.) 
 
 I will treat the following slide presentations :
 
@@ -48,4 +52,7 @@ I will treat the following slide presentations :
 *   [Effects in RSiena on the C++ side] 
     
 We shall see how far I get.  
-In any case, we should come far enough so that you can make the assignment.
+In any case, we should come far enough so that you can make the assignment.   
+
+####
+_Monday November 11, 2024; 14.00-16.00 (time zone Amsterdam NL)_
