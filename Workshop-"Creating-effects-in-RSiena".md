@@ -24,6 +24,7 @@ These two things are treated in https://www.stats.ox.ac.uk/~snijders/siena/Works
 * To get a sense of some straightforward C++ classes that are used for creating effects,
 look at the following examples of C++ classes in `RSiena`:    
 1. The function which is used for the behavior effect `avXAlt`:    
+[AverageReciprocatedAlterEffect.h](https://github.com/stocnet/rsiena/blob/main/src/model/effects/AverageReciprocatedAlterEffect.h)             
 <a href="https://github.com/stocnet/rsiena/blob/main/src/model/effects/AverageReciprocatedAlterEffect.h" target="_blank">https://github.com/stocnet/rsiena/blob/main/src/model/effects/AverageReciprocatedAlterEffect.h</a>            
 and the corresponding .cpp file        
 [AverageReciprocatedAlterEffect.cpp](https://github.com/stocnet/rsiena/blob/main/src/model/effects/AverageReciprocatedAlterEffect.cpp)       
