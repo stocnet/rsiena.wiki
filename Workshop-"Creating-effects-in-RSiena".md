@@ -30,6 +30,8 @@ look at the following examples of C++ classes in `RSiena`:
 <a href="https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.h" target="_new">https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.h</a>            
 (and the corresponding .cpp file).
 
+***
+
 ####
 _Tuesday November 5, 2024; 10.00-12.00 (time zone Amsterdam NL)_
 
