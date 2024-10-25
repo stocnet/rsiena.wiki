@@ -12,16 +12,19 @@ A prerequisite for the workshop is a basic knowledge of C++ programming.
 ####
 _Preparations to do before the course_
 
-* Make sure that you know about `inheritance` in C++.
+* Make sure that you know about the concept of `inheritance` in C++.
 * Find out (if it is new to you) how to install the `RSiena` package from source.   
 
 These two things are treated in https://www.stats.ox.ac.uk/~snijders/siena/Workshop_Effects.htm.    
 
 * To get a sense of some straightforward C++ classes that are used for creating effects,
 look at the following examples of C++ classes in `RSiena`:    
-1. The function which is used for the behavior effect `avXAlt`: https://github.com/stocnet/rsiena/blob/main/src/model/effects/AverageReciprocatedAlterEffect.h (and the corresponding .cpp file).
-2. The function which is used for the network effect effects `inPop`, `inPopSqrt`, and `inPop.c`: 
-https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.h (and the corresponding .cpp file).
+1. The function which is used for the behavior effect `avXAlt`:    
+ https://github.com/stocnet/rsiena/blob/main/src/model/effects/AverageReciprocatedAlterEffect.h     
+(and the corresponding .cpp file).
+2. The function which is used for the network effect effects `inPop`, `inPopSqrt`, and `inPop.c`:     
+https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.h     
+(and the corresponding .cpp file).
 
 ####
 _Tuesday November 5, 2024; 10.00-12.00 (time zone Amsterdam NL)_
