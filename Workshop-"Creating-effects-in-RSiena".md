@@ -28,8 +28,9 @@ look at the following examples of C++ classes in `RSiena`:
 and the corresponding .cpp file        
 [AverageReciprocatedAlterEffect.cpp](https://github.com/stocnet/rsiena/blob/main/src/model/effects/AverageReciprocatedAlterEffect.cpp)       
 2. The function which is used for the network effect effects `inPop`, `inPopSqrt`, and `inPop.c`:       
+[IndegreePopularityEffect.h](https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.h)     
+and the corresponding .cpp file   
 [IndegreePopularityEffect.cpp](https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.cpp)   
-(and the corresponding .cpp file).
 
 ***
 
