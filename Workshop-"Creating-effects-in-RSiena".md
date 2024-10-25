@@ -30,7 +30,11 @@ and the corresponding .cpp file
 2. The function which is used for the network effect effects `inPop`, `inPopSqrt`, and `inPop.c`:       
 [IndegreePopularityEffect.h](https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.h)     
 and the corresponding .cpp file   
-[IndegreePopularityEffect.cpp](https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.cpp)   
+[IndegreePopularityEffect.cpp](https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.cpp)    
+   
+ Also look at their definitions in the manual; calculating the effect statistics in these classes is done by the use of, respectively, `egoStatistic` and `tieStatistic`.     
+You are just requested to take a look and try to make sense of what is going on there.
+   
 
 ***
 
