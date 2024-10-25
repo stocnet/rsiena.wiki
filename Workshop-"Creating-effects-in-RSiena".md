@@ -19,10 +19,12 @@ These two things are treated in https://www.stats.ox.ac.uk/~snijders/siena/Works
 
 * To get a sense of some straightforward C++ classes that are used for creating effects,
 look at the following examples of C++ classes in `RSiena`:    
+
 1. The function which is used for the behavior effect `avXAlt`:    
 
 <a href="https://github.com/stocnet/rsiena/blob/main/src/model/effects/AverageReciprocatedAlterEffect.h" target="_blank">https://github.com/stocnet/rsiena/blob/main/src/model/effects/AverageReciprocatedAlterEffect.h</a>            
-(and the corresponding .cpp file).
+(and the corresponding .cpp file).     
+
 2. The function which is used for the network effect effects `inPop`, `inPopSqrt`, and `inPop.c`:     
 <a href="https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.h" target="_new">https://github.com/stocnet/rsiena/blob/main/src/model/effects/IndegreePopularityEffect.h</a>            
 (and the corresponding .cpp file).
