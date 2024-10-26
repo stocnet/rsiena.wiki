@@ -1,12 +1,14 @@
-### Workshop "constructing effects in RSiena"
+### Workshop "Constructing effects in RSiena"
   
-Teacher: Tom A.B. Snijders  
+Teacher: Tom A.B. Snijders    
+(University of Groningen / University of Oxford)
   
 _The workshop will be online_  
   
 This is a workshop for RSiena users. There are no financial costs.  
 The aim is that workshop participants will be able to create their own effects.  
-A prerequisite for the workshop is a basic knowledge of C++ programming.
+A prerequisite for the workshop is a basic knowledge of C++ programming.   
+Registration is closed.    
 
 ***
 
@@ -42,22 +44,26 @@ we will be online 10.00-10.15, break, 10.20-10.35, short break, 10.40-10.50; bre
 
 I will treat the following slide presentations :
 
-*   _Effects in RSiena: The R side_     
+*   _Effects in RSiena: The R side_    :       
 [Effects_basis_s.pdf](https://github.com/user-attachments/files/17529886/Effects_basis_s.pdf)
     
-*   _Effects in RSiena on the C++ side_     
-     
+*   _Effects in RSiena on the C++ side_    :      
 [Effects_C_s.pdf](https://github.com/user-attachments/files/17529901/Effects_C_s.pdf)
 
 We shall see how far I get.  
 In any case, we should come far enough so that you can make the assignment.   
 
-*  _Assignment_    
-
+*  _Assignment_    :    
 [Effects_assignment_s.pdf](https://github.com/user-attachments/files/17529923/Effects_assignment_s.pdf)
 
 ***
 
-#### _Monday November 11, 2024; 14.00-16.00 (time zone Amsterdam NL)_
+#### _Monday November 11, 2024; 14.00-16.00 (time zone Amsterdam NL)_   
+
+Provisional programme:   
+* Treat the assigment
+* Question time 
+* Whatever is left
+* Question time again.
 
 *** 
