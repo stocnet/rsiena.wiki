@@ -1,4 +1,8 @@
-This webpage contains statistical and methodological papers about SIENA, as well as a lot of teaching materials.
+This webpage contains statistical and methodological papers about `SIENA`.
+
+* For teaching materials, go to [the `literature` page of the `Siena` website](https://www.stats.ox.ac.uk/~snijders/siena/siena_articles.htm).
+
+* For applications of `RSiena`, go to [the `applications` page of the `Siena` website](https://www.stats.ox.ac.uk/~snijders/siena/siena_applications.htm).
 
 # Manual
 
@@ -48,6 +52,8 @@ DOI: https://doi.org/10.1093/jrsssa/qnac009
 * Mark Lubell, John Scholz, Ramiro Berardo, and Garry Robins (2012). Testing Policy Theory with Statistical Models of Networks. Policy Studies Journal 40, 351-374. DOI: https://dx.doi.org/10.1111/j.1541-0072.2012.00457.x
 * Garry Robins, Jenny M. Lewis, and Peng Wang (2012). Statistical Network Analysis for Analyzing Policy Networks. Policy Studies Journal 40, 375-401. DOI: https://dx.doi.org/10.1111/j.1541-0072.2012.00458.x
 * Tom A.B. Snijders. (2011). Statistical Models for Social Networks. Annual Review of Sociology, 37, 129-151. DOI: http://dx.doi.org/10.1146/annurev.soc.012809.102709 eprint: https://www.annualreviews.org/doi/pdf/10.1146/annurev.soc.012809.102709
+* Veenstra, R., Bertogna, T., and Laninga-Wijnen, L. (2024). The growth of longitudinal social network analysis: A review of the key data sets and topics in research on child and adolescent development. In M. E. Feinberg & D. W. Osgood (Eds.), Teen Friendship Networks, Development, and Risky Behavior (pp. 326-352).
+DOI:[https://dx.doi.org/10.1093/oso/9780197602317.003.0014](https://dx.doi.org/10.1093/oso/9780197602317.003.0014)
 * Veenstra, R., and Dijkstra, J.K. (2011). Transformations in Peer Networks. Chapter 7 (pp. 135-154) in B. Laursen and W.A. Collins (eds.), Relationship Pathways: From Adolescence to Young Adulthood. New York: Sage.
 * Veenstra, R., and Steglich, C. (2012). Actor-based model for network and behavior dynamics: A tool to examine selection and influence processes. Chapter 34 (pp. 598-618) in B. Laursen, T. D. Little, and N. A. Card (Eds.), Handbook of developmental research methods. New York: Guilford Press.
 
