@@ -60,7 +60,7 @@ In any case, we should come far enough so that you can make the assignment.
 
 #### _Monday November 11, 2024; 14.00-16.00 (time zone Amsterdam NL)_   
 
-_ Provisional programme _  
+_Provisional programme_    
 * Treat the assigment
 * Question time 
 * Whatever is left
