@@ -96,5 +96,9 @@ DOI:[https://dx.doi.org/10.1093/oso/9780197602317.003.0014](https://dx.doi.org/1
 * Savoia, Laura (2007), L'analisi della dinamica del network con SIENA. In: A. Salvini (a cura di), Analisi delle reti sociali. Teorie, metodi, applicazioni, Milano: FrancoAngeli. (The software demonstration here is outdated; it uses the old StOCNET implementation.)
 
 ## In Spanish and Catalan
-* Jariego, Isidro Maya, and de Federico de la Rua, Ainhoa (2006), El analisis dinamico de redes sociales con SIENA. In: Jose Luis Molina, Agueda Quiroga, Joel Marti, Isidro Maya Jariego, and Ainhoa de Federico (eds.), Talleres de autoformacion con progamas informaticos de analisis de redes sociales, Bellaterra: Universitat Autonoma de Barcelona, Servei de Publicacions.
-* de Federico de la Rua, Ainhoa (2005), El analisis dinamico de redes sociales con SIENA. Metodo, Discusion y Aplicacion. Empiria, 10, 151-181. [A preprint is available here](https://www.stats.ox.ac.uk/~snijders/siena/deFedericoSIENA.pdf).
+* Alejandro Espinosa-Rada (2022). Modelos estocásticos orientados en el actor utilizando RSiena (I). Guión básico introductorio. REDES 33.1, 92-99.
+    DOI:[ https://dx.doi.org/10.5565/rev/redes.936](https://dx.doi.org/10.5565/rev/redes.936)
+* Alejandro Espinosa-Rada (2022).[ Modelos estocásticos orientados en el actor utilizando RSiena (II). Formato de los Datos.](https://revistes.uab.cat/redes/article/view/v33-n1-espinosarada2/937-pdf-es) REDES 33.1, 100-111.
+    DOI:[ https://dx.doi.org/10.5565/rev/redes.937](https://dx.doi.org/10.5565/rev/redes.937)
+* Ainhoa de Federico de la Rua (2005). El analisis dinamico de redes sociales con SIENA. Metodo, Discusion y Aplicacion. Empiria, 10, 151-181. [A preprint is available here](https://www.stats.ox.ac.uk/~snijders/siena/deFedericoSIENA.pdf).
+* Isidro Maya Jariego and Ainhoa de Federico de la Rua (2006). El analisis dinamico de redes sociales con SIENA. In: Jose Luis Molina, Agueda Quiroga, Joel Marti, Isidro Maya Jariego, and Ainhoa de Federico (eds.), Talleres de autoformacion con progamas informaticos de analisis de redes sociales, Bellaterra: Universitat Autonoma de Barcelona, Servei de Publicacions.
