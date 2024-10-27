@@ -15,7 +15,7 @@ References (further see the webpage with statistical literature and the webpage 
 * Berardo, R., and Scholz, J.T. (2010), Self-Organizing Policy Networks: Risk, Partner Selection and Cooperation in Estuaries. American Journal of Political Science, 54: 632-649.
 * Borgatti, S.P., Foster, P.C., 2003. The network paradigm in organizational research: a review and typology. Journal of Management, 29: 991-1013.
 * Burk, W.J., Steglich, C.E.G., and Snijders, T.A.B. (2007) Beyond dyadic interdependence: Actor-oriented models for co-evolving social networks and individual behaviors, International Journal of Behavioral Development, 31: 397-404.
-* Journal of Research on Adolescence (2013). Special Issue: Network and Behavior Dynamics in Adolescence. Volume 23, Issue 3.
+* Journal of Research on Adolescence (2013). Special Issue: Network and Behavior Dynamics in Adolescence. Volume 23, Issue 3. https://onlinelibrary.wiley.com/toc/15327795/2013/23/3
 * R Development Core Team (2024) R: A Language and Environment for Statistical Computing. R Foundation for Statistical Computing, Vienna, Austria. http://www.R-project.org.
 * Ruth Ripley, Tom A.B. Snijders, Zsófia Boda, Andras Vörös, and Paulina Preciado (2024). Manual for SIENA version 4.0. Oxford: University of Oxford, Department of Statistics, http://www.stats.ox.ac.uk/~snijders/siena/.
 * Tom A.B. Snijders (2001) The statistical evaluation of social network dynamics, Sociological Methodology - 2001, 40: 361-395.
