@@ -9,17 +9,18 @@ This refers to repeated measures of networks on a given node set (although it is
 
 The model implemented is the Stochastic Actor-oriented Model (`SAOM`). For non-directed networks, also the tie-oriented `LERGM` is implemented.
 
-##Longitudinal data of networks and behavior:     
+## Longitudinal data of networks and behavior:     
 This is like longitudinal network data, but in addition there are one or more changing nodal variables that are also treated as dependent variables, and referred to as behavior. The network will influence the dynamics of the behavior, and the behavior will influence the dynamics of the network. In other words, this is about the co-evolution of networks and behavior.
 
 ## Longitudinal data of multivariate ('multilayer') networks:    
 This refers to a combination of several networks with the same actor set. These are jointly the dependent variables. The dynamics of each network will be influenced by each of the other networks. This can be combined with behavioral dependent variables.
 
+## SIENA   
 The name SIENA stands for _Simulation Investigation for Empirical Network Analysis_. 
-The method is implemented in the R package RSiena, and its sister package multiSiena.
+The method is implemented in the R package `RSiena`, and its sister package `multiSiena`.
 The main approach used by SIENA for modeling dynamics of network (or of networks and behavior) is an actor-oriented model, in which it is assumed that the social actors who are represented by the nodes in the network play a crucial role in changing their ties to other actors; in the case of associated behavior dynamics, also in changing their behavior. All of these models are Markov chain models; such models are more applicable to relations and behavioral variables that can be regarded as states than to relations or behavior that are more adequately regarded as non-enduring events.
 
-The statistical analysis in SIENA is done on the basis of computer simulation of the network. This can be time consuming. In view of the detailed approach to network dynamics and the required computing resources, the method is applicable in principle to networks on approximately 10 to 1,000 nodes. For multiple replications of smaller networks (from 4 or 5 up to 40 or 60 nodes), a multilevel option sienaBayes() is available in `multiSiena`. The latter package is available from [the Siena downloads site](https://www.stats.ox.ac.uk/~snijders/siena/siena_downloads.htm).
+The statistical analysis in SIENA is done on the basis of computer simulation of the network. This can be time consuming. In view of the detailed approach to network dynamics and the required computing resources, the method is applicable in principle to networks on approximately 10 to 1,000 nodes. For multiple replications of smaller networks (from 4 or 5 up to 40 or 60 nodes), a multilevel option `sienaBayes` is available in `multiSiena`. The latter package is available from [the Siena downloads site](https://www.stats.ox.ac.uk/~snijders/siena/siena_downloads.htm).
 
 A scientific summary is available through the link to the right of this page. 
 The methods implemented in SIENA are described in the papers given in the webpage with literature. 
