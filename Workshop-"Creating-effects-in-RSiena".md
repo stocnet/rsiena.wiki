@@ -38,8 +38,10 @@ You are just requested to take a look and try to make sense of what is going on 
 
 #### _Tuesday November 5, 2024; 10.00-12.00 (time zone Amsterdam NL)_      
 _Rhythm:_     
-we will be online 10.00-10.15, break, 10.20-10.35, short break, 10.40-10.50; break;    
-11.05-11.20, break, 11.25-11.40, break, 11.45-12.00.     
+we will be online     
+10.00-10.15, short break, 10.20-10.35, short break, 10.40-10.50;    
+break;        
+11.05-11.20, short break, 11.25-11.40, short break, 11.45-12.00.     
 (This is to avoid 'online fatigue'; let us see if it works.) 
 
 I will treat the following slide presentations :
