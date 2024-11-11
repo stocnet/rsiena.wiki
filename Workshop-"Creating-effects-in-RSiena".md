@@ -5,7 +5,8 @@ Teacher: Tom A.B. Snijders
   
 _The workshop was online_  
   
-This is a workshop for RSiena users. There are no financial costs.  
+This was a workshop for RSiena users.  The contents were the following.    
+***
 The aim is that workshop participants will be able to create their own effects.  
 A prerequisite for the workshop is a basic knowledge of C++ programming; and experience with `RSiena`, of course. 
 
@@ -36,12 +37,6 @@ You are just requested to take a look and try to make sense of what is going on 
 #### _Programme_
 
 #### _Tuesday November 5, 2024; 10.00-12.00 (time zone Amsterdam NL)_      
-_Rhythm:_     
-we will be online     
-10.00-10.15, short break, 10.20-10.35, short break, 10.40-10.50;    
-break;        
-11.05-11.20, short break, 11.25-11.40, short break, 11.45-12.00.     
-(This is to avoid 'online fatigue'; let us see if it works.) 
 
 I will treat the following slide presentations :
 
