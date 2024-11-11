@@ -3,12 +3,11 @@
 Teacher: Tom A.B. Snijders    
 (University of Groningen / University of Oxford)
   
-_The workshop will be online_  
+_The workshop was online_  
   
 This is a workshop for RSiena users. There are no financial costs.  
 The aim is that workshop participants will be able to create their own effects.  
-A prerequisite for the workshop is a basic knowledge of C++ programming; and experience with `RSiena`, of course.   
-Registration is closed.    
+A prerequisite for the workshop is a basic knowledge of C++ programming; and experience with `RSiena`, of course. 
 
 ***
 
@@ -49,24 +48,22 @@ I will treat the following slide presentations :
 *   _Effects in RSiena: The R side_    :  
 [Effects_basis_s.pdf](https://github.com/user-attachments/files/17611246/Effects_basis_s.pdf)
     
-*   _Effects in RSiena on the C++ side_    :  
-[Effects_C_s.pdf](https://github.com/user-attachments/files/17611243/Effects_C_s.pdf)
+*   _Effects in RSiena on the C++ side_    :   
+[Effects_C_s.pdf](https://github.com/user-attachments/files/17706048/Effects_C_s.pdf)
 
 
-We shall see how far I get.  
-In any case, we should come far enough so that you can make the assignment.   
+We came far enough to make the following assignment.   
 
 *  _Assignment_    :    
-[Effects_assignment_s.pdf](https://github.com/user-attachments/files/17529923/Effects_assignment_s.pdf)
+[Effects_assignment_s.pdf](https://github.com/user-attachments/files/17706065/Effects_assignment_s.pdf)
 
 ***
 
 #### _Monday November 11, 2024; 14.00-16.00 (time zone Amsterdam NL)_   
 
-_Provisional programme_    
-* Treat the assigment
+_Programme_    
 * Question time 
-* Whatever is left
-* Question time again.
+* Treat the assigment
+* Discussion time again.
 
 *** 
