@@ -1,7 +1,7 @@
 # Workshops and courses:
 
 * There are frequent courses, usually multi-day. 
-* The 15th Winter School on Longitudinal Social Network Analysis and Advanced Siena Users' Meeting (AdSUM-2025),
+* The "15th Winter School on Longitudinal Social Network Analysis and Advanced Siena Users' Meeting (AdSUM-2025)",
 taught by Christian Steglich and Tom Snijders, will take place 20-24 January 2025 in Groningen.    
 Further information and registration is at https://steglich.gmw.rug.nl/workshops/Groningen2025-call.htm .   
 * There will be an online livestream workshop "Introduction to longitudinal social network analysis using RSiena", taught by Tom Snijders. It will take place February 18-20, 2025.     
