@@ -1,12 +1,9 @@
 # Workshops and courses:
 
 * There are frequent courses, usually multi-day. 
-* The "15th Winter School on Longitudinal Social Network Analysis and Advanced Siena Users' Meeting (AdSUM-2025)",
-taught by Christian Steglich and Tom Snijders, will take place 20-24 January 2025 in Groningen.    
-Further information and registration is at https://steglich.gmw.rug.nl/workshops/Groningen2025-call.htm .   
-* There will be an online livestream workshop "Introduction to longitudinal social network analysis using RSiena", taught by Tom Snijders. It will take place February 18-20, 2025.     
-The announcement is at https://instats.org/seminar/longitudinal-social-network-analysis2. 
-
+* Instats offers an introductory online workshop about the Stochastic Actor-oriented Model and the `RSiena` package, taught by Tom Snijders. It is an on-demand workshop, which you can follow at your own time and at your own pace.
+It consists of 18 recorded sessions of 45 minutes each.    
+The course is at https://instats.org/seminar/longitudinal-social-network-analysis.
 
 # Previous workshops, still with valuable material:
 
