@@ -10,7 +10,7 @@ Registration on the [conference website](https://www.insna.org/events/sunbelt-20
 * 24 June 2025: full-day workshop *Advanced RSiena workshop* at the 2025 Sunbelt conference in Paris.
 Registration on the [conference website](https://www.insna.org/events/sunbelt-2025--paris). Teacher will be *Tom Snijders*.
 * 24 June 2025: half-day workshop *Introduction to the analysis of multilevel network dynamics using multiSiena* at the 2025 Sunbelt conference in Paris. Registration on the [conference website](https://www.insna.org/events/sunbelt-2025--paris). Teacher will be *Johan Koskinen*.
-* The next *Winter School on RSiena* is expected for January 2026.
+* The next *Winter School on RSiena* (in Groningen, NL) is expected for January 2026.
 
 # Previous workshops, still with valuable material:
 
