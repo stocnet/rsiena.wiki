@@ -4,6 +4,7 @@
     * [[Scientific Summary]]
     * [[Literature]]
     * [[Applications]]
+    * [[More applications]]
 
 * Downloads
     * [[SIENA in R]]
