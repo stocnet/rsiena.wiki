@@ -1,47 +1,13 @@
 <html>
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<meta content="text/html; charset=iso-8859-1" https-equiv="Content-Type">
-<link type="text/css" href="dans.css" rel="stylesheet">
-<meta charset="UTF-8">
-</head>
-<body height="100%" class="BODY" leftmargin="0" topmargin="0" background="icc.jpg" marginheight="0" marginwidth="0" text="#000000">
-
 <table valign="right" class="content" align="center" border="0"><tbody>
 <tr>
-<td valign="top">
-    <img src="spacer.gif" height="1" width="20">
-</td>
-   <td align="left" valign="top" width="100%">
-    <p><br><spacer type="vertical" size="15"><br><p style="text-align:right">
-    <i><a href="siena.html" target="_top">Back to the main Siena page</a></i></p>
-	<p style="text-align:left">
-    </p>
 <h3>
     <center>
     <i><b>Applications of Siena</b></i>
     </center>
     </h3>
-
-    <spacer type="vertical" size="5"><br></spacer></spacer></p>
 </td>
   </tr>
-<tr>
-<td colspan="8" bgcolor="009966" height="4">
-   </td>
-  </tr>
-<tr>
-<td colspan="8" bgcolor="white" height="4">
-   </td>
-  </tr>
-<tr>
-<td valign="top">
-    <img src="spacer.gif" height="1" width="20">
-</td>
-   <td align="left" valign="top" width="100%">
-
-<p>
-    </p>
 <h4>
     <center>
     <i><b>Contents</b></i>
@@ -146,23 +112,16 @@
 <li> <a href="#italian">In Italian </a>
 	<ul><li> <a href="#italian:networks">Dynamics of Networks </a>
 	</ul>
-
 </ol>
 <p>
 <br>
 </td>
-<td valign="top" width="20">
-    <img src="spacer.gif" height="1" width="20">
-</td>
    </tr>
 <tr>
-<td valign="top" width="20">
-    <img src="spacer.gif" height="1" width="100%">
-</td>
-   <td align="left" valign="top" width="100%">
-
+<td>
    </td>
-  </tr>
+   <td>
+
 <tr>
 <td> </td>
    <td colspan="1" bgcolor="maroon" height="4">
@@ -172,51 +131,13 @@
 <td>
    </td>
    <td>
-   <p><br>
-    Next to the illustrations in the
-    <a href="siena_articles.htm">methodological articles</a>,
-    applications of <i>Siena</i> can be found in
-    the following articles.
-
-
-<p>
-
-<a name="networks"> <spacer type="horizontal" size="1"></spacer></a>
-<br>
-</td>
-<td valign="top" width="20">
-    <img src="spacer.gif" height="1" width="20">
-</td>
-   </tr>
-<tr>
-<td valign="top" width="20">
-    <img src="spacer.gif" height="1" width="100%">
-</td>
-   <td align="left" valign="top" width="100%">
-
-   </td>
-  </tr>
-<tr>
-<td> </td>
-   <td colspan="1" bgcolor="maroon" height="4">
-   </td>
-  </tr>
-<tr>
-<td>
-   </td>
-   <td>
-<p><spacer type="horizontal" size="5"><p>
     <i>
 	 Articles about dynamics of networks </i>
 
-
-<a name="networks:tut"> <spacer type="horizontal" size="1"></spacer></a>
-
+<a name="networks:tut"> </a>
 <p>
 <i>Tutorial / review articles
 </i>
-
-
 <ul>
 <li>David N. Fisher, Amiyaal Ilany, Matthew J. Silk and Tom Tregenza (2017).
 Analysing animal social network dynamics: the potential of stochastic actor-oriented models.
