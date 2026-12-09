@@ -17,24 +17,23 @@ The five introductory scripts mentioned in Section 2.4 of the RSiena users' manu
 
 In addition there are some other scripts.
 
-1. [[RscriptTestGOF]]
+1. [[RscriptTestGOF]] a script demonstrating goodness of fit testing by the function `test_gof`
 1. [RscriptSienaMultiple.R](https://www.stats.ox.ac.uk/~snijders/siena/RscriptSienaMultiple.R) for how to specify models for dynamics of multiple networks;
 this uses a manufactured data set (longitudinal, 2 waves, 2 networks);
-1. [RscriptSienaTimeTest.R](https://www.stats.ox.ac.uk/~snijders/siena/RscriptSienaTimeTest.R) an example of testing time heterogeneity, using the van de Bunt students data set.
+1. [[RscriptSienaTimeTest]] an example of testing time homogeneity, using the van de Bunt students data set;
+1. [[RscriptSienaSymmetric]] a brief example of modeling a non-directed network, using the s50 data set;
+1. [[RscriptSienaOrdered]] an example of modeling a network with ordered ties (i.e., valued ties with a small set of ordered categories), by representing them as multiple, ordered networks, using the van de Bunt students data set;
+1. [[RScriptOnemodeTwomode]] a script illustrating one-mode - two-mode coevolution modeling;
+1. [[RscriptOnestep]] a script to illustrate the use of the one-step estimator;
 1. [RscriptMultipleGroups_meta.R](https://www.stats.ox.ac.uk/~snijders/siena/RscriptMultipleGroups_meta.R) an example of meta-analysis with the metafor package and siena08, and of the multiple group option, using Chris Baerveldt's Dutch Social Behavior data set.
 1. [RscriptMultipleGroups.R](https://www.stats.ox.ac.uk/~snijders/siena/RscriptMultipleGroups.R) a more limited example of the multiple group option and of meta-analysis using function siena08, using Chris Baerveldt's Dutch Social Behavior data set.
-1. [RscriptSienaOrdered.R](https://www.stats.ox.ac.uk/~snijders/siena/RscriptSienaOrdered.R) an example of modeling a network with ordered ties (i.e., valued ties with a small set of ordered categories), by representing them as multiple, ordered networks, using the van de Bunt students data set.
-1. [RscriptSienaBipartite.R](https://www.stats.ox.ac.uk/~snijders/siena/RscriptSienaBipartite.R) an example of co-evolution of a one-mode and a two-mode network, using a set with substance use variables of the Glasgow Teenage Friends and Lifestyle Study data.
 1. Two scripts showing how to analyze a two-mode network as a one-mode network, using structural zeros. This sometimes is useful because it opens up some further possibilities to use RSiena options. The scripts use the data set of the Glasgow Teenage Friends and Lifestyle Study.
    1. [RscriptSienaTwoModeAsOneMode.R](https://www.stats.ox.ac.uk/~snijders/siena/RscriptSienaTwoModeAsOneMode.R) shows how to analyze a two-mode network as a directed one-mode network.
    1. [TwoModeAsSymmetricOneMode_Siena.R](https://www.stats.ox.ac.uk/~snijders/siena/TwoModeAsSymmetricOneMode_Siena.R) shows how to analyze a two-mode network as a symmetric (non-directed) one-mode network.
-1. [RscriptSienaSymmetric.R](https://www.stats.ox.ac.uk/~snijders/siena/RscriptSienaSymmetric.R) a brief example of modeling a non-directed network, using the s50 data set.
 1. Composition change in a network: R script and data for illustration, also see the slides.
 1. Simulation of networks with a given model specification: [NetworkSimulation.R](https://www.stats.ox.ac.uk/~snijders/siena/NetworkSimulation.R).
-1. Goodness of fit: An example script for how to use function *sienaGOF* is in [sienaGOF_vdB.R](https://www.stats.ox.ac.uk/~snijders/siena/sienaGOF_vdB.R)
 1. Scripts to help making selection tables (see the corresponding section in the manual): [SelectionTables.r](https://www.stats.ox.ac.uk/~snijders/siena/SelectionTables.r).
 1. Scripts to help making influence tables (see the corresponding section in the manual): [InfluenceTables.r](https://www.stats.ox.ac.uk/~snijders/siena/InfluenceTables.r).
-(Note: the influence table available 6-16 February, 2018 had an error in the average similarity effect.)
 1. Random coefficient multilevel estimation of the Stochastic Actor-Oriented Model:
    1. [RscriptsienaBayes.r](https://www.stats.ox.ac.uk/~snijders/siena/RscriptsienaBayes.r), an example script for the function *sienaBayes* in RSienaTest, using a [multi-group data set](https://www.stats.ox.ac.uk/~snijders/siena/TwentyOne.RData) from Andrea Knecht's data, of which a description of one class [is to be found here](https://www.stats.ox.ac.uk/~snijders/siena/tutorial2010_data.htm).
    1. [BayesPlots.r](https://www.stats.ox.ac.uk/~snijders/siena/BayesPlots.r), a collection of plotting functions for *sienaBayesFit* objects, produced by *sienaBayes*.
