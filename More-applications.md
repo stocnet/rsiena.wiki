@@ -1,6 +1,6 @@
-### ***Applications of Siena***
+## ***Applications of Siena***
 
-#### ***Contents***
+### ***Contents***
 
 *Categories are not perfect....*
 
@@ -58,24 +58,41 @@
 
 []()
 
-*Articles about dynamics of networks*[]()
+<a id="networks">
+# *Articles about dynamics of networks*[]()
 
-*Tutorial / review articles*
+<a id="networks:tut">
+### *Tutorial / review articles*
 
-- David N. Fisher, Amiyaal Ilany, Matthew J. Silk and Tom Tregenza (2017). Analysing animal social network dynamics: the potential of stochastic actor-oriented models. *Journal of Animal Ecology*, 86, 202-212.  
+- David N. Fisher, Amiyaal Ilany, Matthew J. Silk and Tom Tregenza (2017). 
+  Analysing animal social network dynamics: the potential of stochastic actor-oriented models. 
+  *Journal of Animal Ecology*, 86, 202-212.  
   DOI: [https://dx.doi.org/10.1111/1365-2656.12630](https://dx.doi.org/10.1111/1365-2656.12630).
-- Yuval Kalish (2020). Stochastic Actor-Oriented Models for the Co-Evolution of Networks and Behavior: An Introduction and Tutorial. *Organizational Research Methods*, 23, 511-534.  
+- Yuval Kalish (2020). Stochastic Actor-Oriented Models for the Co-Evolution of Networks and Behavior: 
+  An Introduction and Tutorial. *Organizational Research Methods*, 23, 511-534.  
   DOI: [https://dx.doi.org/10.1177/1094428118825300](https://dx.doi.org/10.1177/1094428118825300)
-- Andrew Pilny, Luisa Ruge-Jones and Marshall Scott Poole (2023). A tutorial for modeling the evolution of network dynamics for multiple groups. *Frontiers in Human Dynamics*, 4:982066.  
+- Andrew Pilny, Luisa Ruge-Jones and Marshall Scott Poole (2023). 
+  A tutorial for modeling the evolution of network dynamics for multiple groups. 
+  *Frontiers in Human Dynamics*, 4:982066.  
   DOI: [https://dx.doi.org/10.3389/fhumd.2022.982066](https://dx.doi.org/10.3389/fhumd.2022.982066).
-- Tom A.B. Snijders, Gerhard G. van de Bunt, and Christian E.G. Steglich (2010). Introduction to actor-based models for network dynamics. *Social Networks*, 32, 44-60.  
+- Tom A.B. Snijders, Gerhard G. van de Bunt, and Christian E.G. Steglich (2010). 
+  Introduction to actor-based models for network dynamics. *Social Networks*, 32, 44-60.  
   DOI: [https://dx.doi.org/10.1016/j.socnet.2009.02.004](https://dx.doi.org/10.1016/j.socnet.2009.02.004)
-- Ralf Wölfer, Nadira S. Faber, and Miles Hewstone (2015). Social network analysis in the science of groups: Cross-sectional and longitudinal applications for studying intra-and intergroup behavior. *Group Dynamics: Theory, Research, and Practice*, 19, 45-61.  
+- András Vörös and Tomáš Diviák (2025). Studying network change in
+  education with stochastic actor-oriented models. Chapter 17 in
+  *Handbook of Social Network Analysis and Education*. Edward Elgar
+  Publishing. DOI <https://doi.org/10.4337/9781035312191.00023>.\
+  An introduction and step-by-step guide.
+- Ralf Wölfer, Nadira S. Faber, and Miles Hewstone (2015). 
+  Social network analysis in the science of groups: 
+  Cross-sectional and longitudinal applications for studying intra-and intergroup behavior. 
+  *Group Dynamics: Theory, Research, and Practice*, 19, 45-61.  
   DOI: [https://dx.doi.org/10.1037/gdn0000021](https://dx.doi.org/10.1037/gdn0000021)
 
 []()
 
-*Research articles*
+<a id="networks:res">
+### *Research articles*
 
 - Rick Aalbers and Rongkang Ma (2023). The Roles of Supply Networks and Board Interlocks in Firms' Technological Entry and Exit: Evidence from the Chinese Automotive Industry. *Management and Organization Review*, 19, 279-315.  
   DOI: [https://dx.doi.org/10.1017/mor.2023.5](https://dx.doi.org/10.1017/mor.2023.5).
@@ -561,8 +578,8 @@
   DOI: [https://doi.org/10.1007/s10964-024-02003-9](https://doi.org/10.1007/s10964-024-02003-9).
 - Zuo, M.H., Lai, H.L., Liang, Z.Y. and Zuo, J.Y. (2025). [Research on the dynamic evolution mechanism of brand competition relationship networks based on stochastic actor-oriented models](https://aisel.aisnet.org/iceb2025/33/). In Li, E.Y. et al. (Eds.) *Proceedings of The International Conference on Electronic Business*, Volume 25 (pp. 357-362). ICEB '25, Hanoi, Vietnam, August 21-25, 2025.
 
-[]()  
-*Articles about Multilevel (Multi-Group) Analysis of Network Dynamics*
+<a id="networks:mulev">
+### *Articles about Multilevel (Multi-Group) Analysis of Network Dynamics*
 
 - Weihua An (2015). Multilevel meta network analysis with application to studying network dynamics of network interventions. *Social Networks*, 43, 48-56.  
   DOI: [https://dx.doi.org/10.1016/j.socnet.2015.03.006](https://dx.doi.org/10.1016/j.socnet.2015.03.006).
@@ -595,17 +612,18 @@
 - Linda Zhao (2023).Networks in the making: Friendship segregation and ethnic homophily. *Social Science Research*, 110, 102813.  
   DOI: [https://dx.doi.org/10.1016/j.ssresearch.2022.102813](https://dx.doi.org/10.1016/j.ssresearch.2022.102813)
 
-[]()  
-*Articles about dynamics of personal networks.*
+<a id="networks:pers">
+### *Articles about dynamics of personal networks.*
 
 - Miranda J. Lubbers, Jose Luis Molina, Jurgen Lerner, Ulrik Brandes, Javier Avila, Christopher McCarty (2010). Longitudinal analysis of personal networks. The case of Argentinean migrants in Spain. *Social Networks*, 32, 91-104.  
   DOI: [https://dx.doi.org/10.1016/j.socnet.2009.05.001](https://dx.doi.org/10.1016/j.socnet.2009.05.001).
 
-[]()
 
-*Articles about dynamics of networks and behavior.*[]()
+<a id="netbeh:tut">
+## *Articles about dynamics of networks and behavior.*[]()
 
-*Tutorial / review articles*
+<a id="netbeh:rev">
+### *Tutorial / review articles*
 
 - Jasperina Brouwer and Dominik E. Froehlich (2020). Co-Evolution Models of Longitudinally Measured Interactions. In: *Analyzing Group Interactions; A Guidebook for Qualitative, Quantitative and Mixed Methods*, edited by Matthias Huber and Dominik E. Froehlich. Abingdon: Routledge.  
   ISBN: 978-0-367-32111-6.
@@ -630,9 +648,9 @@
 - Ralf Wölfer, Nadira S. Faber, and Miles Hewstone (2015). Social network analysis in the science of groups: Cross-sectional and longitudinal applications for studying intra-and intergroup behavior. *Group Dynamics: Theory, Research, and Practice*, 19, 45-61.  
   DOI: [https://dx.doi.org/10.1037/gdn0000021](https://dx.doi.org/10.1037/gdn0000021)
 
-[]()
 
-*Meta-analyses of Siena results*
+<a id="netbeh:meta">
+### *Meta-analyses of Siena results*
 
 - Xiaoping Deng, Chen Xu, Maowei Cheng, and Xiangkui Zhang (2017). [Peer selection and peer influence: A meta-analysis on social network based research on adolescent delinquency](). *Advances in Psychological Science*, 25 (11): 1898-1909. (in Chinese)  
   DOI: [https://dx.doi.org/10.3724/SP.J.1042.2017.01898](https://dx.doi.org/10.3724/SP.J.1042.2017.01898)
@@ -645,9 +663,8 @@
 - Torrejón-Guirado, María-Carmen, Miguel Ángel Baena-Jiménez, Marta Lima-Serrano, Hein de Vries, and Liesbeth Mercken (2023). The influence of peer's social networks on adolescent’s cannabis use: a systematic review of longitudinal studies. *Frontiers in Psychiatry*, 14: 1306439.  
   DOI: [https://doi.org/10.3389/fpsyt.2023.1306439](https://doi.org/10.3389/fpsyt.2023.1306439)
 
-[]()
-
-*Special issue*
+<a id="netbeh:special">
+### *Special issue*
 
 - *Journal of Research on Adolescence, 23, Issue 3, pages 399-603.*  
   [Special Issue: Network and Behavior Dynamics in Adolescence](https://dx.doi.org/10.1111/jora.2013.23.issue-3).
@@ -656,9 +673,8 @@
   René Veenstra, Jan Kornelis Dijkstra, Christian Steglich and Maarten H. W. Van Zalk (2013). Network-Behavior Dynamics. *Journal of Research on Adolescence, 23, 399-412.*  
   DOI: [https://dx.doi.org/10.1111/jora.12070](https://dx.doi.org/10.1111/jora.12070).
 
-[]()
-
-[]()*Research articles*
+<a id="netbeh:res">
+### *Research articles*
 
 - jimi adams and David R. Schaefer (2016). How Initial Prevalence Moderates Network-based Smoking Change: Estimating Contextual Effects with Stochastic Actor-based Models. *Journal of Health and Social Behavior* , 57, 22-38.  
   DOI: [https://dx.doi.org/10.1177/0022146515627848](https://dx.doi.org/10.1177/0022146515627848)
@@ -1225,8 +1241,8 @@
 - Franziska Zuber (2015). Spread of Unethical Behavior in Organizations: A Dynamic Social Network Perspective. *Journal of Business Ethics* 131, 151-172.  
   DOI: [https://dx.doi.org/10.1007/s10551-014-2270-0](https://dx.doi.org/10.1007/s10551-014-2270-0)
 
-[]()  
-*Articles about Multilevel (Multi-Group) Analysis of Network and Behavior Dynamics*
+<a id="netbeh:mulev">
+### *Articles about Multilevel (Multi-Group) Analysis of Network and Behavior Dynamics*
 
 - Zsófia Boda and Bálint Néray (2025). The role of peers’ perceptions in ethnic self-identification. *European Sociological Review*, in press.  
   DOI: [https://doi.org/10.1093/esr/jcaf024](https://doi.org/10.1093/esr/jcaf024)  
@@ -1296,13 +1312,11 @@
 - Maoxin Zhang, Hongyun Liu and Yunyun Zhang (2020). Adolescent social networks and physical, verbal, and indirect agression in China: The moderating role of gender. *Frontiers in Psychology*, 11.  
   DOI: [https://doi.org/10.3389/fpsyg.2020.00658](https://doi.org/10.3389/fpsyg.2020.00658)
 
-[]()
+<a id="twomode">
+### *Articles about two-mode networks.*
 
-*Articles about two-mode networks.*
-
-[]()
-
-*Articles about two-mode networks, without a one-mode network*
+<a id="twomode:pure">
+### *Articles about two-mode networks, without a one-mode network*
 
 - Richard A. Benton (2016). Corporate governance and nested authority: Cohesive network structure, actor-driven mechanisms, and the balance of power in American corporations. *American Journal of Sociology*, 122, 661-713.  
   DOI: [https://doi.org/10.1086/689397](https://doi.org/10.1086/689397)
@@ -1322,9 +1336,8 @@
 - Minghong Xu and Siddhartha Bhattacharyya (2021). Taste transitivity for collaborative filtering: A stochastic network dynamics approach. *Decision Sciences*, 52, 629-660.  
   DOI: [https://doi.org/10.1111/deci.12347](https://doi.org/10.1111/deci.12347)
 
-[]()
-
-*Articles about two-mode networks co-evolving with a one-mode network*
+<a id="twomode:co-evol">
+### *Articles about two-mode networks co-evolving with a one-mode network*
 
 (Some papers about multilevel one-mode - two-mode co-evolution models are in the [section on articles about Multilevel Multivariate Network Models](#multi:mulev).)
 
@@ -1371,9 +1384,8 @@
 - Cheng Wang, John R. Hipp, Carter T. Butts, and Cynthia M. Lakon (2022). The Moderating Role of Context: Relationships between Individual Behaviors and Social Networks. *Sociological Focus*, 55:2, 191-212.  
   DOI: [https://doi.org/10.1080/00380237.2022.2049409](https://doi.org/10.1080/00380237.2022.2049409).
 
-[]()
-
-*Articles about two-mode networks co-evolving with another two-mode network*
+<a id="twotwomode">
+### *Articles about two-mode networks co-evolving with another two-mode network*
 
 - Tom A.B. Snijders and Beata Łopaciuk-Gonczaryk (2025). [Double agency and co-evolution for two-mode networks, with an application to corporate interlocks and firms' environmental performance](). *Social Networks*, 83, 92-104.  
   DOI: [https://doi.org/10.1016/j.socnet.2025.05.008](https://doi.org/10.1016/j.socnet.2025.05.008).
@@ -1382,11 +1394,11 @@
   
   [This is the associated script (also in the Supplementary Materials).](TwoModeInfluence.R).
 
-[]()
+<a id="multi">
+## *Multivariate and valued networks*
 
-*Multivariate and valued networks*
-
-[]()*Research articles*
+<a id="multi:res">
+### *Research articles*
 
 - Christian Berger and Jan Kornelis Dijkstra (2013). Competition, Envy, or Snobbism? How Popularity and Friendships Shape Antipathy Networks of Adolescents. *Journal of Research on Adolescence*, 23, 486-495.  
   DOI: [https://dx.doi.org/10.1111/jora.12048](https://dx.doi.org/10.1111/jora.12048)
@@ -1469,7 +1481,8 @@
 - Mingling Xiong, Xiaolin Guo, and Ping Ren (2025). Are peer-rejected adolescents more likely to become bullies or victims? A longitudinal social network analysis. *Journal of Youth and Adolescence*, 54, 955-966.  
   DOI: [https://doi.org/10.1007/s10964-024-02110-7](https://doi.org/10.1007/s10964-024-02110-7)
 
-[]()*Articles about Multilevel (Multi-Group) Analysis of Multivariate Network Dynamics*
+<a id="multi:mulev">
+### *Articles about Multilevel (Multi-Group) Analysis of Multivariate Network Dynamics*
 
 - Ana Bravo, Robert W. Krause, Rosario Ortega-Ruiz, and Eva M. Romera (2024). How adolescents' popularity perceptions change: Measuring interactions between popularity and friendship networks. *Social Networks*, 78, 12-24.  
   DOI: [https://doi.org/10.1016/j.socnet.2023.10.004](https://doi.org/10.1016/j.socnet.2023.10.004)  
@@ -1509,7 +1522,8 @@
   (Uses sienaBayes).  
   DOI: [https://doi.org/10.1038/s41598-023-43346-w](https://doi.org/10.1038/s41598-023-43346-w)
 
-[]()*Articles about Analysis of Multivariate Multilevel Network Dynamics*
+<a id="multi:mulevAMN">
+### *Articles about Analysis of Multivariate Multilevel Network Dynamics*
 
 - Alejandro Espinosa-Rada, Elisa Bellotti, Martin G. Everett, and Christoph Stadtfeld (2024). Co-evolution of a socio-cognitive scientific network: A case study of citation dynamics among astronomers. *Social Networks*, 78, 92-108.  
   DOI: [https://doi.org/10.1016/j.socnet.2023.11.008](https://doi.org/10.1016/j.socnet.2023.11.008)
@@ -1517,9 +1531,8 @@
   (Uses sienaBayes).  
   DOI: [https://doi.org/10.3389/fsoc.2023.933216](https://doi.org/10.3389/fsoc.2023.933216)
 
-[]()
-
-*Articles about Stationary SAOMS ('Stationary Stochastic Actor-oriented Models')*
+<a id="stationary">
+## *Articles about Stationary SAOMS ('Stationary Stochastic Actor-oriented Models')*
 
 - Elisa Bellotti, András Vörös, Mattimi Passah, Quinnie Doreen Nongrum, Carinthia Balabet Nengnong, Charishma Khongwir, Annemieke van Eijk, Anne Kessler, Rajiv Sarkar, Jane M. Carlton, Sandra Albert (2023). Social network and household exposure explain the use of malaria prevention measures in rural communities of Meghalaya, India. *medRxiv* 2023.04.23.23288997.  
   DOI: [https://doi.org/10.1101/2023.04.23.23288997](https://doi.org/10.1101/2023.04.23.23288997)  
@@ -1530,9 +1543,8 @@
   DOI: [https://doi.org/10.1038/s41598-025-85240-7](https://doi.org/10.1038/s41598-025-85240-7%20target=)  
   (Co-evolution of a one-mode and a two-mode network; multilevel analysis of 10 village networks. Revised version of Bellotti et al. (2023) listed above.)
 
-[]()
-
-*Articles about exponential random graph models*
+<a id="ergm">
+###*Articles about exponential random graph models*
 
 - Chu-Shore, Jesse (2010). Homogenization and specialization effects of international trade: are cultural goods exceptional? *World Development* 38, 37-47.  
   DOI: [https://dx.doi.org/10.1016/j.worlddev.2009.06.001](https://dx.doi.org/10.1016/j.worlddev.2009.06.001).
@@ -1569,60 +1581,63 @@
 - Paola Zappa (2011). The network structure of knowledge sharing among physicians. *Quality and Quantity*, 45, 1109-1126.  
   DOI: [https://dx.doi.org/10.1007/s11135-011-9494-1](https://dx.doi.org/10.1007/s11135-011-9494-1)
 
-[]()
+<a id="chinese">
+## *In Chinese*
 
-[]()*In Chinese: Dynamics of networks.*
+<a id="chinese:net">
+### *Dynamics of networks.*
 
 - Benhai Guo, Jiawen Kan, Jinghui Fan, Ge Zhang (2025). Evolution Path of International Data Intellectual Property Cooperation Based on Complex Networks. *Economic geograph* 45(6), 140-150.  
   DOI: [https://doi.org/10.15957/j.cnki.jjdl.2025.06.014](https://doi.org/10.15957/j.cnki.jjdl.2025.06.014)
 
-[]()*In Chinese: Dynamics of networks and behavior.*
+
+<a id="chinese:netbeh"> 
+### *Dynamics of networks and behavior.*
 
 - Ming-Yi Chang and Chyi-In Wu (2013). [Who benefits most from friendship? Dynamics of adolescent friendship network and academic performance](). [*Taiwanese Sociology*](https://www.ios.sinica.edu.tw/ios/E/?pid=252), 26, 97-146.
 - Xiaoping Deng, Chen Xu, Maowei Cheng, and Xiangkui Zhang (2017). [Peer selection and peer influence: A meta-analysis on social network based research on adolescent delinquency](). *Advances in Psychological Science*, 25 (11): 1898-1909.  
   DOI: [https://dx.doi.org/10.3724/SP.J.1042.2017.01898](https://dx.doi.org/10.3724/SP.J.1042.2017.01898)
 - Can Wang and Xijin Tang (2018). [Study of College Students' Friendships by Stochastic Actor-Oriented Models and iView Analysis.]() *Journal of Systems Science and Mathematical Sciences*, 38, 163-176.
 
-[]()
 
-[]()
+<a id="dutch"> 
+## *In Dutch*
 
-*In Dutch: Dynamics of networks and behavior.*
-
+<a id="dutch:netbeh"> 
+### *Dynamics of networks and behavior.*
 - Ruben de Cuyper, Frank Weerman en Stijn Ruiter (2009), [De co-evolutie van vriendschapsrelaties en delinquent gedrag onder Nederlandse jongeren](). *Mens en Maatschappij*, 84, 300-328.
 - Lydia Laninga-Wijnen, Zeena Harakeh, Christian Steglich, Jan K. Dijkstra, René Veenstra, and Wilma Vollebergh (2017). Populaire jongeren zetten een norm voor vriendschappen en agressie in de klas. *Kind en adolescent*, 38.4, 212-232.  
   DOI: [https://doi.org/10.1007/s12453-017-0160-9](https://doi.org/10.1007/s12453-017-0160-9)
 
-[]()
+<a id="french"> 
+## In French*
 
-[]()
-
-*In French: Dynamics of networks*
+<a id="french:networks"> 
+### In French: Dynamics of networks*
 
 - Emmanuel Lazega, Lise Mounier, Tom Snijders, et Paola Tubaro (2008), [Réseaux et controverses: de l'effet des normes sur la dynamique des structures]().  
   *Revue Française de Sociologie*, 49, 467-498.
 
-[]()
-
-*In French: exponential random graph models*
+<a id="french:ergm"> 
+### *In French: exponential random graph models*
 
 - Christophe Boschet and Tina Rambonilaza (2010), [Les mécanismes de coordination dans les réseaux sociaux : un cadre analytique de la dynamique territoriale](https://www.cairn.info/resume.php?ID_ARTICLE=RERU_103_0569).  
   *Economie régionale et urbaine* (3/2010), 569-593.
 
-[]()
+<a id="hungar"> 
+## *In Hungarian*
 
-[]()
-
-*In Hungarian: Dynamics of multivariate networks.*
+<a id="hungar:multi"> 
+### *Dynamics of multivariate networks.*
 
 - Dorottya Kisfalusi and Károly Takács (2018). A pletyka és a reputáció összefüggései középiskolai osztályközösségekben. *Szociológiai Szemle*, 28(1), 83-104.  
   [https://real.mtak.hu/80872/1/83\_104.pdf]()
 
-[]()
+<a id="russian"> 
+## *In Russian*
 
-[]()
-
-*In Russian: Dynamics of networks and behavior.*
+<a id="russian:netbeh"> 
+### *Dynamics of networks and behavior.*
 
 - Sofia Dokuka, Diliara Valeeva, and Maria Yudkevich (2015). [Co-Evolution of Social Networks and Student Performance](https://ideas.repec.org/a/nos/voprob/2015i3p44-65.html). *Educational Studies*, Higher School of Economics, issue 3, pages 44-65.  
   DOI: [https://dx.doi.org/10.17323/1814-9545-2015-3-44-65](https://dx.doi.org/10.17323/1814-9545-2015-3-44-65).
@@ -1630,10 +1645,11 @@
 - Sofia V. Dokuka and Maria M. Yudkevich (2020). [The role of trust in students friendship network evolution](https://publications.hse.ru/en/view/399734478) . *Educational Studies* 3, 95-109.  
   DOI: [10.17323/1814-9545-2020-3-95-109](https://dx.doi.org/10.17323/1814-9545-2020-3-95-109).
 
-[]()
+<a id="spanish"> 
+## *In Spanish*
 
-[]()
-
+<a id="spanish:tut"> 
+### *Dynamics of networks and behavior.*
 *In Spanish: Tutorial articles*
 
 - Alejandro Espinosa-Rada (2022). [Modelos estocásticos orientados en el actor utilizando RSiena (I). Guión básico introductorio.](https://revistes.uab.cat/redes/article/view/v33-n1-espinosarada1/936-pdf-es) *REDES* 33.1, 92-99.  
@@ -1641,9 +1657,8 @@
 - Alejandro Espinosa-Rada (2022). [Modelos estocásticos orientados en el actor utilizando RSiena (II). Formato de los Datos.](https://revistes.uab.cat/redes/article/view/v33-n1-espinosarada2/937-pdf-es) *REDES* 33.1, 100-111.  
   DOI: [https://dx.doi.org/10.5565/rev/redes.937](https://dx.doi.org/10.5565/rev/redes.937)
 
-[]()
-
-*In Spanish: Dynamics of networks*
+<a id="spanish:networks"> 
+### *Dynamics of networks*
 
 - Chris Baerveldt, Gerhard G. van de Bunt, Ainhoa de Federico (2010), [Cómo y por qué los modelos de selección difieren entre estudiantes. La influencia potencial de los tamaños de la red, el nivel de información y la pertenencia a grupos](https://revista-redes.rediris.es/html-vol19/vol19_12e.htm) . [*REDES*](https://revistes.uab.cat/redes/article/view/v19-n2-baerveldt-van-de-bunt-de-federico/259-pdf-es) Vol. 19, p. 272-300.  
   This is not an empirical application, but a theoretical study relevant to model selection.  
@@ -1653,23 +1668,23 @@
 - Julio Díaz-José, Roberto Rendón-Medel, Jorge Aguilar-Ávila, Manrrubio Muñoz-Rodríguez (2013). [Análisis dinámico de redes en la difusión de innovaciones agrícolas](https://www.revistasinifap.org.mx/index.php/Agricolas/article/view/2890/2423) *Revista Mexicana de Ciencias Agrícolas*, 4(7), 1095-1102.  
   This article was published simultaneously in a Spanish and an English version.
 
-[]()*In Spanish: Dynamics of personal networks*
+<a id="spanish:pers"> 
+### *In Spanish: Dynamics of personal networks*
 
 - Isidro Maya Jariego, Daniel Holgado Ramos and Miranda J. Lubbers (2018) Efectos de la estructura de las redes personales en la red sociocentrica de una cohorte de estudiantes en transicion de la ensenanza secundaria a la universidad. *Universitas Psychological*, 17(1), 1-12.  
   DOI: [https://doi.org/10.11144/Javeriana.upsy17-1.eerp](https://doi.org/10.11144/Javeriana.upsy17-1.eerp).
 
-[]()
-
-*In Spanish: Dynamics of networks and behavior*
+<a id="spanish:netbeh"> 
+### *In Spanish: Dynamics of networks and behavior*
 
 - Diego Palacios and Christian Berger (2015). Are good students desirable friends? Evidence for friendship selection among elementary students / ¿Son los buenos estudiantes amigos deseables? Evidencia para la selección de amistad entre estudiantes de educación primaria. *Estudios de Psicología: Studies in Psychology*, 36, 496-508.  
   DOI: [https://dx.doi.org/10.1080/02109395.2015.1028729](https://dx.doi.org/10.1080/02109395.2015.1028729).
 
-[]()
+<a id="italian"> 
+## *In Italian: Dynamics of networks*
 
-[]()
-
-*In Italian: Dynamics of networks*
+<a id="italian:networks"> 
+### *Dynamics of networks*
 
 - Joselle Dagnes (2014). [Struttura e dinamica dei legami inter-organizzativi nel capitalismo finanziario italiano](https://www.rivisteweb.it/doi/10.1425/77412). *Stato e mercato*, 2/2014.  
   DOI: [10.1425/77412](https://www.rivisteweb.it/doi/10.1425/77412)
