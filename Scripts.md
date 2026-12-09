@@ -17,6 +17,7 @@ The five introductory scripts mentioned in Section 2.4 of the RSiena users' manu
 
 In addition there are some other scripts.
 
+1. [RscriptTestGOF]
 1. [RscriptSienaMultiple.R](https://www.stats.ox.ac.uk/~snijders/siena/RscriptSienaMultiple.R) for how to specify models for dynamics of multiple networks;
 this uses a manufactured data set (longitudinal, 2 waves, 2 networks);
 1. [RscriptSienaTimeTest.R](https://www.stats.ox.ac.uk/~snijders/siena/RscriptSienaTimeTest.R) an example of testing time heterogeneity, using the van de Bunt students data set.
