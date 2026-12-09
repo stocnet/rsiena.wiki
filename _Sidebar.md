@@ -3,7 +3,7 @@
 * Background
     * [[Scientific Summary]]
     * [[Literature]]
-    * [[More applications]]
+    * [[Applications]]
 
 * Downloads
     * [[SIENA in R]]
