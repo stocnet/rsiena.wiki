@@ -3,7 +3,6 @@
 * Background
     * [[Scientific Summary]]
     * [[Literature]]
-    * [[Applications]]
     * [[More applications]]
 
 * Downloads
