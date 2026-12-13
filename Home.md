@@ -38,7 +38,8 @@ Further information on RSiena is on [the Siena website](https://stocnet.github.i
 RSiena was the recipient of the 2017 INSNA William D Richards Award. 
 This is a "lifetime achievement award" for "publically available social network analysis software without which it would be impossible to study social networks".
 
-Further documentation is given in [the Siena wiki](https://stocnet.github.io/rsiena/#documentation-and-help).
+The Siena website contains a page with [introductory reading](https://stocnet.github.io/rsiena/index.html#introductory-reading)
+and a page with [further documentation](https://stocnet.github.io/rsiena/#documentation-and-help).
 
 The SIENA program is part of an ongoing research effort. 
 The research team is composed of Tom Snijders, Christian Steglich, Johan Koskinen, Nynke Niezink, Viviana Amati, Daniel Gotthardt, Christoph Stadtfeld, Robert Krause, and James Hollway, with earlier contributions from Ruth Ripley, Krists Boitmanis, Felix Schönenberger, Charlotte Greenan, Josh Lospinoso, Paulina Preciado, Michael Schweinberger, Mark Huisman, and Marijtje van Duijn. 
