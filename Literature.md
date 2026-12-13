@@ -29,6 +29,9 @@ DOI:[ http://dx.doi.org/10.1146/annurev-statistics-060116-054035](http://dx.doi.
 * Tom A.B. Snijders (2017) (first edition 2014). Siena: Statistical Modeling of Longitudinal Network Data. Pp. 1718-1725 in Reda Alhajj and Jon Rokne (eds.) Encyclopedia of Social Network Analysis and Mining. New York: Springer.    
 DOI: https://doi.org/10.1007/978-1-4614-7163-9_312-1.
 * Tom A.B. Snijders and Christian E.G. Steglich (2024) (first edition 2011). Network Dynamics. Chapter 34 (pp. 501-512) in John McLevey, John Scott and Peter J. Carrington (eds.), [The SAGE Handbook of Social Network Analysis](https://uk.sagepub.com/en-gb/eur/the-sage-handbook-of-social-network-analysis/book277881), 2nd edition. London: Sage. 
+* András Vörös and Tomáš Diviák (2025). Studying network change in education with stochastic actor-oriented models. Chapter 17 in Handbook of Social Network Analysis and Education. Edward Elgar Publishing.     
+DOI https://doi.org/10.4337/9781035312191.00023.    
+An introduction and step-by-step guide.
 
 ## Longitudinal data of networks and behavior   
 * Christian E.G. Steglich, Tom A.B. Snijders, and Michael Pearson (2010). Dynamic Networks and Behavior: Separating Selection from Influence. Sociological Methodology, 40, 329-393.    
