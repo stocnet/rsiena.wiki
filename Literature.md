@@ -2,7 +2,7 @@ This webpage contains statistical and methodological papers about `SIENA`.
 
 * For teaching materials, go to [the `literature` page of the `Siena` website](https://www.stats.ox.ac.uk/~snijders/siena/siena_articles.htm).
 
-* For applications of `RSiena`, go to [the `applications` page of the `Siena` website](https://www.stats.ox.ac.uk/~snijders/siena/siena_applications.htm).
+* For applications of `RSiena`, go to [the `applications` page of this wiki](https://github.com/stocnet/rsiena/wiki/Applications).
 
 # Manual
 
