@@ -33,12 +33,12 @@ The address is https://groups.io/g/RSiena.
 SIENA version 4, also called RSiena, is a contributed package for the R statistical system, see https://cran.r-project.org/package=RSiena. 
 It can be installed in the regular way from CRAN, but often a more recent version is obtainable as indicated at the downloads page. 
 The incorporation of RSiena in R makes available all other possibilities offered by R; in particular, to execute R in a Mac, Unix/Linux, or Solaris environment. 
-Further information on RSiena is on [the Siena website](https://www.stats.ox.ac.uk/~snijders/siena/).
+Further information on RSiena is on [the Siena website](https://stocnet.github.io/rsiena/).
 
 RSiena was the recipient of the 2017 INSNA William D Richards Award. 
 This is a "lifetime achievement award" for "publically available social network analysis software without which it would be impossible to study social networks".
 
-Known bugs and new papers are given at [the Siena news page](https://www.stats.ox.ac.uk/~snijders/siena/siena_news.htm).
+Further documentation is given in [the Siena wiki](https://stocnet.github.io/rsiena/#documentation-and-help).
 
 The SIENA program is part of an ongoing research effort. 
 The research team is composed of Tom Snijders, Christian Steglich, Johan Koskinen, Nynke Niezink, Viviana Amati, Daniel Gotthardt, Christoph Stadtfeld, Robert Krause, and James Hollway, with earlier contributions from Ruth Ripley, Krists Boitmanis, Felix Schönenberger, Charlotte Greenan, Josh Lospinoso, Paulina Preciado, Michael Schweinberger, Mark Huisman, and Marijtje van Duijn. 
