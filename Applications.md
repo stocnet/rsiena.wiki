@@ -81,7 +81,7 @@
 - András Vörös and Tomáš Diviák (2025). Studying network change in
   education with stochastic actor-oriented models. Chapter 17 in
   *Handbook of Social Network Analysis and Education*. Edward Elgar
-  Publishing. DOI <https://doi.org/10.4337/9781035312191.00023>.\
+  Publishing. DOI <https://doi.org/10.4337/9781035312191.00023>.\     
   An introduction and step-by-step guide.
 - Ralf Wölfer, Nadira S. Faber, and Miles Hewstone (2015). 
   Social network analysis in the science of groups: 
@@ -1399,12 +1399,12 @@
 
 #### *Articles about two-mode networks co-evolving with another two-mode network*
 
-- Tom A.B. Snijders and Beata Łopaciuk-Gonczaryk (2025). [Double agency and co-evolution for two-mode networks, with an application to corporate interlocks and firms' environmental performance](). *Social Networks*, 83, 92-104.  
+- Tom A.B. Snijders and Beata Łopaciuk-Gonczaryk (2025). Double agency and co-evolution for two-mode networks, with an application to corporate interlocks and firms' environmental performance. *Social Networks*, 83, 92-104.  
   DOI: [https://doi.org/10.1016/j.socnet.2025.05.008](https://doi.org/10.1016/j.socnet.2025.05.008).
   
   This paper presents how to specify agency for both modes in stochastic actor-oriented models, and how to specify influence and selection between two two-mode networks, if the first network serves to define the connections between the actors in the other.
   
-  [This is the associated script (also in the Supplementary Materials).](TwoModeInfluence.R).
+  The associated script is in the Supplementary Materials.
 
 <a id="multi">
 
@@ -1415,9 +1415,8 @@
 #### *Research articles*
 
 - Christian Berger and Jan Kornelis Dijkstra (2013). Competition, Envy, or Snobbism? How Popularity and Friendships Shape Antipathy Networks of Adolescents. *Journal of Research on Adolescence*, 23, 486-495.  
-  DOI: [https://dx.doi.org/10.1111/jora.12048](https://dx.doi.org/10.1111/jora.12048)
-- *A paper about a stochastic actor-based model not using Siena*:
-  
+  DOI: [https://dx.doi.org/10.1111/jora.12048](https://dx.doi.org/10.1111/jora.12048)    
+- *A paper about a stochastic actor-based model not using Siena*:      
   Federico Bianchi, Andreas Flache, and Flaminio Squazzoni (2020). Solidarity in collaboration networks when everyone competes for the strongest partner: a stochastic actor-based simulation model. *Journal of Mathematical Sociology*, 44, 249-266.  
   DOI: [https://dx.doi.org/10.1080/0022250X.2019.1704284](https://dx.doi.org/10.1080/0022250X.2019.1704284)
 - Andrea Fronzetti Colladon, Francesca Grippa, Elisa Battistoni, Peter Gloor and Agostino La Bella (2017). What Makes You Popular: Beauty, Personality or Intelligence? *International Journal of Entrepreneurship and Small Business*, 35(2), 162-186.  
@@ -1466,9 +1465,19 @@
   DOI: [https://doi.org/10.1016/j.marpol.2019.103767](https://doi.org/10.1016/j.marpol.2019.103767)
 - Birgit Pauksztat and Denise Salin (2020). Targets' social relationships as antecedents and consequences of workplace bullying: A social network perspective. *Frontiers in Psychology* , 10: 3077.  
   DOI: [https://doi.org/10.3389/fpsyg.2019.03077](https://doi.org/10.3389/fpsyg.2019.03077)
-- Oleksandra Poquet and Jelena Jovanovic (2020, March 23-27). Intergroup and interpersonal forum positioning in shared-thread and post-reply networks. Paper presented at *LAK’20*, March 23–27, 2020, Frankfurt, Germany.  
+- Vieri Pistocchi and Filip Agneessens (2026). 
+  Mechanisms reinforcing and countering segregation: How existing
+  friendship and dislike ties impact friendship homophily and dislike
+  heterophily among Muslim and non-Muslim students in German schools.
+  *Social Networks*, 88, 112–131.     
+  DOI: [https://doi.org/10.1016/j.socnet.2026.10.002](https://doi.org/10.1016/j.socnet.2026.10.002)
+- Oleksandra Poquet and Jelena Jovanovic (2020, March 23-27). 
+   Intergroup and interpersonal forum positioning in shared-thread and post-reply networks.     
+  Paper presented at *LAK’20*, March 23–27, 2020, Frankfurt, Germany.   
   DOI: [https://doi.org/10.1145/3375462.3375533](https://doi.org/10.1145/3375462.3375533)
-- J. Ashwin Rambaran, Jan Kornelis Dijkstra, Anke Munniksma, and Antonius H.N. Cillessen (2015). The development of adolescents' friendships and antipathies: A longitudinal multivariate network test of balance theory. *Social Networks*, 43, 162-176.  
+- J. Ashwin Rambaran, Jan Kornelis Dijkstra, Anke Munniksma, and Antonius H.N. Cillessen (2015). 
+   The development of adolescents' friendships and antipathies: A longitudinal multivariate network test of balance theory. 
+   *Social Networks*, 43, 162-176.   
   DOI: [https://dx.doi.org/10.1016/j.socnet.2015.05.003](https://dx.doi.org/10.1016/j.socnet.2015.05.003)
 - Ashwin Rambaran, Jan Kornelis Dijkstra and Rene Veenstra (2020). Bullying as a group process in childhood: A longitudinal social network analysis. *Child Development*, 91, 1336-1352.  
   DOI: [https://doi.org/10.1111/cdev.13298](https://doi.org/10.1111/cdev.13298)
